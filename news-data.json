@@ -1,22 +1,22 @@
 {
-  "lastUpdated": "2026-12-03T05:15:23.322599+08:00",
+  "lastUpdated": "2026-12-04T08:48:37.566955+08:00",
   "weather": {
     "city": "Kuala Lumpur & Klang Valley",
-    "temp": "25°C",
-    "condition": "Scattered Afternoon Showers",
+    "temp": "26°C",
+    "condition": "Clear / Partly Cloudy",
     "rainChance": "100% Rain",
     "alert": "⚠️ MetMalaysia: Northeast Monsoon Active • Rain Advisory in Effect"
   },
   "markets": [
     {
       "label": "USD/MYR",
-      "value": "4.133",
+      "value": "4.168",
       "change": "+0.08%",
       "isUp": true
     },
     {
       "label": "SGD/MYR",
-      "value": "3.199",
+      "value": "3.220",
       "change": "+0.04%",
       "isUp": true
     },
@@ -34,11 +34,395 @@
     }
   ],
   "executiveSummary": [
-    "Diplomacy & National (3 Dec 2026): SPM leak suspect has child sitting for 2026 exams, say Perak police...",
-    "Diplomacy & National (3 Dec 2026): Sabah Governor Musa Aman’s lawyers issue letter of demand to ‘The Edge’ over Pan Borneo ar...",
-    "Diplomacy & National (3 Dec 2026): MACC probes possible corruption, abuse of power in RM4.83m RMAF drug smuggling case..."
+    "Diplomacy & National (4 Dec 2026): Lured into stripping on video calls, then blackmailed: 13 charged in Johor sextortion crac...",
+    "Diplomacy & National (4 Dec 2026): Man killed in suspected debt dispute in Gombak, injured suspect arrested...",
+    "Diplomacy & National (4 Dec 2026): ECRL could turn Kelantan into a same-day gold shopping destination for Klang Valley visito..."
   ],
   "stories": [
+    {
+      "date": "2026-12-04",
+      "dateLabel": "4 Dec 2026",
+      "category": "Diplomacy & National",
+      "tag": "Putrajaya",
+      "headline": "Lured into stripping on video calls, then blackmailed: 13 charged in Johor sextortion crackdown",
+      "summary": "KUALA LUMPUR, Dec 4 — Victims were lured into undressing during video calls before being blackmailed with intimate scree...",
+      "takeaways": [
+        "Reported by Malay Mail (4 Dec 2026).",
+        "Tap 'Read Full News Article' below for complete coverage and official statements."
+      ],
+      "sourceName": "Malay Mail",
+      "sourceUrl": "https://www.malaymail.com/news/malaysia/2026/12/04/lured-into-stripping-on-video-calls-then-blackmailed-13-charged-in-johor-sextortion-crackdown/245826",
+      "readTime": "2 min read",
+      "id": 1
+    },
+    {
+      "date": "2026-12-04",
+      "dateLabel": "4 Dec 2026",
+      "category": "Diplomacy & National",
+      "tag": "Putrajaya",
+      "headline": "Man killed in suspected debt dispute in Gombak, injured suspect arrested",
+      "summary": "KUALA LUMPUR, Dec 4 — A suspected row over a debt turned deadly in Gombak yesterday, with a 52-year-old man found fatall...",
+      "takeaways": [
+        "Reported by Malay Mail (4 Dec 2026).",
+        "Tap 'Read Full News Article' below for complete coverage and official statements."
+      ],
+      "sourceName": "Malay Mail",
+      "sourceUrl": "https://www.malaymail.com/news/malaysia/2026/12/04/man-killed-in-suspected-debt-dispute-in-gombak-injured-suspect-arrested/245825",
+      "readTime": "2 min read",
+      "id": 2
+    },
+    {
+      "date": "2026-12-04",
+      "dateLabel": "4 Dec 2026",
+      "category": "Diplomacy & National",
+      "tag": "Putrajaya",
+      "headline": "ECRL could turn Kelantan into a same-day gold shopping destination for Klang Valley visitors",
+      "summary": "KOTA BHARU, Dec 4 — The East Coast Rail Link (ECRL), which begins commercial passenger services on December 12, is expec...",
+      "takeaways": [
+        "Reported by Malay Mail (4 Dec 2026).",
+        "Tap 'Read Full News Article' below for complete coverage and official statements."
+      ],
+      "sourceName": "Malay Mail",
+      "sourceUrl": "https://www.malaymail.com/news/malaysia/2026/12/04/ecrl-could-turn-kelantan-into-a-same-day-gold-shopping-destination-for-klang-valley-visitors/245791",
+      "readTime": "2 min read",
+      "id": 3
+    },
+    {
+      "date": "2026-12-04",
+      "dateLabel": "4 Dec 2026",
+      "category": "Diplomacy & National",
+      "tag": "Putrajaya",
+      "headline": "Malaysia’s new Cybercrimes Bill: What it means for your privacy, digital identity and online security",
+      "summary": "KUALA LUMPUR, Dec 4 — Malaysians could face tougher penalties for cyber offences ranging from hacking and identity theft...",
+      "takeaways": [
+        "Reported by Malay Mail (4 Dec 2026).",
+        "Tap 'Read Full News Article' below for complete coverage and official statements."
+      ],
+      "sourceName": "Malay Mail",
+      "sourceUrl": "https://www.malaymail.com/news/malaysia/2026/12/04/malaysias-new-cybercrimes-bill-what-it-means-for-your-privacy-digital-identity-and-online-security/245258",
+      "readTime": "2 min read",
+      "id": 4
+    },
+    {
+      "date": "2026-12-04",
+      "dateLabel": "4 Dec 2026",
+      "category": "Diplomacy & National",
+      "tag": "Putrajaya",
+      "headline": "Sarawak’s Lubok Punggor aims to boost rice yields with mechanised farming",
+      "summary": "GEDONG, Dec 3 — Rows of oil palm trees line both sides of the road as visitors approach Kampung Lubok Punggor, which gra...",
+      "takeaways": [
+        "Reported by Malay Mail (4 Dec 2026).",
+        "Tap 'Read Full News Article' below for complete coverage and official statements."
+      ],
+      "sourceName": "Malay Mail",
+      "sourceUrl": "https://www.malaymail.com/news/malaysia/2026/12/03/sarawaks-lubok-punggor-aims-to-boost-rice-yields-with-mechanised-farming/245789",
+      "readTime": "2 min read",
+      "id": 5
+    },
+    {
+      "date": "2026-12-04",
+      "dateLabel": "4 Dec 2026",
+      "category": "Diplomacy & National",
+      "tag": "Putrajaya",
+      "headline": "Anwar wants PwD representation in civil service raised to at least 6pc",
+      "summary": "KUALA LUMPUR, Dec 3 — Prime Minister Datuk Seri Anwar Ibrahim has directed the government to increase the representation...",
+      "takeaways": [
+        "Reported by Malay Mail (4 Dec 2026).",
+        "Tap 'Read Full News Article' below for complete coverage and official statements."
+      ],
+      "sourceName": "Malay Mail",
+      "sourceUrl": "https://www.malaymail.com/news/malaysia/2026/12/03/anwar-wants-pwd-representation-in-civil-service-raised-to-at-least-6pc/245822",
+      "readTime": "2 min read",
+      "id": 6
+    },
+    {
+      "date": "2026-12-04",
+      "dateLabel": "4 Dec 2026",
+      "category": "Bursa & Economy",
+      "tag": "Markets",
+      "headline": "Ringgit slips against US dollar as stronger US jobs data lifts greenback",
+      "summary": "KUALA LUMPUR, Dec 3 — The ringgit ended mostly higher against major currencies on Thursday but weakened against the US d...",
+      "takeaways": [
+        "Reported by Malay Mail (4 Dec 2026).",
+        "Tap 'Read Full News Article' below for complete coverage and official statements."
+      ],
+      "sourceName": "Malay Mail",
+      "sourceUrl": "https://www.malaymail.com/news/money/2026/12/03/ringgit-slips-against-us-dollar-as-stronger-us-jobs-data-lifts-greenback/245811",
+      "readTime": "2 min read",
+      "id": 7
+    },
+    {
+      "date": "2026-12-04",
+      "dateLabel": "4 Dec 2026",
+      "category": "Bursa & Economy",
+      "tag": "Markets",
+      "headline": "Eco-Shop, KPJ Healthcare, Top Glove among 20 companies joining expanded Bursa Malaysia index on Dec 21",
+      "summary": "KUALA LUMPUR, Dec 3 — Bursa Malaysia Bhd and FTSE Russell announced the 20 companies that will join the FTSE Bursa Malay...",
+      "takeaways": [
+        "Reported by Malay Mail (4 Dec 2026).",
+        "Tap 'Read Full News Article' below for complete coverage and official statements."
+      ],
+      "sourceName": "Malay Mail",
+      "sourceUrl": "https://www.malaymail.com/news/money/2026/12/03/eco-shop-kpj-healthcare-top-glove-among-20-companies-joining-expanded-bursa-malaysia-index-on-dec-21/245810",
+      "readTime": "2 min read",
+      "id": 8
+    },
+    {
+      "date": "2026-12-04",
+      "dateLabel": "4 Dec 2026",
+      "category": "Bursa & Economy",
+      "tag": "Markets",
+      "headline": "AI set to create 217 million jobs but wipe out 128 million by 2032, WEF says",
+      "summary": "GENEVA, Dec 3 — The World Economic Forum (WEF) forecasts that artificial intelligence (AI) will contribute to a net gain...",
+      "takeaways": [
+        "Reported by Malay Mail (4 Dec 2026).",
+        "Tap 'Read Full News Article' below for complete coverage and official statements."
+      ],
+      "sourceName": "Malay Mail",
+      "sourceUrl": "https://www.malaymail.com/news/money/2026/12/03/ai-set-to-create-217-million-jobs-but-wipe-out-128-million-by-2032-wef-says/245805",
+      "readTime": "2 min read",
+      "id": 9
+    },
+    {
+      "date": "2026-12-04",
+      "dateLabel": "4 Dec 2026",
+      "category": "Bursa & Economy",
+      "tag": "Markets",
+      "headline": "Bursa Malaysia falls below 1,600 points as profit-taking continues",
+      "summary": "KUALA LUMPUR, Dec 3 — Bursa Malaysia closed lower on Thursday amid continued profit-taking ahead of the weekend, an anal...",
+      "takeaways": [
+        "Reported by Malay Mail (4 Dec 2026).",
+        "Tap 'Read Full News Article' below for complete coverage and official statements."
+      ],
+      "sourceName": "Malay Mail",
+      "sourceUrl": "https://www.malaymail.com/news/money/2026/12/03/bursa-malaysia-falls-below-1600-points-as-profit-taking-continues/245804",
+      "readTime": "2 min read",
+      "id": 10
+    },
+    {
+      "date": "2026-12-04",
+      "dateLabel": "4 Dec 2026",
+      "category": "Bursa & Economy",
+      "tag": "Markets",
+      "headline": "Putrajaya aims for ‘Malaysia Mall’ by early 2027 to take local SMEs to China and Asean shoppers",
+      "summary": "KUALA LUMPUR, Dec 3 — The government aims to establish a “Malaysia Mall” or “Malaysia Pavilion” on selected e-commerce p...",
+      "takeaways": [
+        "Reported by Malay Mail (4 Dec 2026).",
+        "Tap 'Read Full News Article' below for complete coverage and official statements."
+      ],
+      "sourceName": "Malay Mail",
+      "sourceUrl": "https://www.malaymail.com/news/money/2026/12/03/putrajaya-aims-for-malaysia-mall-by-early-2027-to-take-local-smes-to-china-and-asean-shoppers/245784",
+      "readTime": "2 min read",
+      "id": 11
+    },
+    {
+      "date": "2026-12-04",
+      "dateLabel": "4 Dec 2026",
+      "category": "National Affairs",
+      "tag": "Nation",
+      "headline": "Gukesh yet to find winning form at World Chess Championship",
+      "summary": "Gukesh Dommaraju was held to a second straight draw by Uzbek challenger Javokhir Sindarov, leaving the Indian defending champion 5-3 down in the best-of-14 contest.",
+      "takeaways": [
+        "Reported by Free Malaysia Today (4 Dec 2026).",
+        "Tap 'Read Full News Article' below for complete coverage and official statements."
+      ],
+      "sourceName": "Free Malaysia Today",
+      "sourceUrl": "https://www.freemalaysiatoday.com/category/world/2026/12/04/gukesh-yet-to-find-winning-form-at-world-chess-championship",
+      "readTime": "2 min read",
+      "id": 12
+    },
+    {
+      "date": "2026-12-04",
+      "dateLabel": "4 Dec 2026",
+      "category": "National Affairs",
+      "tag": "Nation",
+      "headline": "Trump signs law to speed up energy projects",
+      "summary": "The permitting reform bill aims to expedite everything from power lines to pipelines, highways, mines and power facilities, including those that run on renewables.",
+      "takeaways": [
+        "Reported by Free Malaysia Today (4 Dec 2026).",
+        "Tap 'Read Full News Article' below for complete coverage and official statements."
+      ],
+      "sourceName": "Free Malaysia Today",
+      "sourceUrl": "https://www.freemalaysiatoday.com/category/world/2026/12/04/trump-signs-law-to-speed-up-energy-projects",
+      "readTime": "2 min read",
+      "id": 13
+    },
+    {
+      "date": "2026-12-04",
+      "dateLabel": "4 Dec 2026",
+      "category": "National Affairs",
+      "tag": "Nation",
+      "headline": "Kushner sues over book’s claim he controlled corrupt Gulf ‘slush fund’",
+      "summary": "The book alleges that Jared Kushner had access to US$2 billion in secret bank accounts funded by the UAE and Saudi Arabia during US president Donald Trump's first term.",
+      "takeaways": [
+        "Reported by Free Malaysia Today (4 Dec 2026).",
+        "Tap 'Read Full News Article' below for complete coverage and official statements."
+      ],
+      "sourceName": "Free Malaysia Today",
+      "sourceUrl": "https://www.freemalaysiatoday.com/category/world/2026/12/04/kushner-sues-over-book-s-claim-he-controlled-corrupt-gulf-slush-fund",
+      "readTime": "2 min read",
+      "id": 14
+    },
+    {
+      "date": "2026-12-04",
+      "dateLabel": "4 Dec 2026",
+      "category": "National Affairs",
+      "tag": "Nation",
+      "headline": "For some commuters, the train to work just got cheaper",
+      "summary": "Certain KTM riders expect to save more than RM100 a month, while others are reconsidering whether to drive to work.",
+      "takeaways": [
+        "Reported by Free Malaysia Today (4 Dec 2026).",
+        "Tap 'Read Full News Article' below for complete coverage and official statements."
+      ],
+      "sourceName": "Free Malaysia Today",
+      "sourceUrl": "https://www.freemalaysiatoday.com/category/leisure/2026/12/04/for-some-commuters-the-train-to-work-just-got-cheaper",
+      "readTime": "2 min read",
+      "id": 15
+    },
+    {
+      "date": "2026-12-04",
+      "dateLabel": "4 Dec 2026",
+      "category": "National Affairs",
+      "tag": "Nation",
+      "headline": "GPS mayor, 4-term DAP rep trade barbs over Pending’s future",
+      "summary": "DAP’s Violet Yong questions Wee Hong Seng’s record as Kuching South mayor, while the GPS candidate asks what two decades of opposition representation has achieved.",
+      "takeaways": [
+        "Reported by Free Malaysia Today (4 Dec 2026).",
+        "Tap 'Read Full News Article' below for complete coverage and official statements."
+      ],
+      "sourceName": "Free Malaysia Today",
+      "sourceUrl": "https://www.freemalaysiatoday.com/category/nation/2026/12/04/gps-mayor-4-term-dap-rep-trade-barbs-over-pending-s-future",
+      "readTime": "2 min read",
+      "id": 16
+    },
+    {
+      "date": "2026-12-04",
+      "dateLabel": "4 Dec 2026",
+      "category": "National Affairs",
+      "tag": "Nation",
+      "headline": "Datuk bandar GPS, wakil rakyat DAP 4 penggal saling bidas soal masa depan Pending",
+      "summary": "Violet Yong daripada DAP persoal rekod Wee Hong Seng sebagai datuk bandar Kuching Selatan manakala calon GPS tanya apa pencapaian dua dekad perwakilan pembangkang.",
+      "takeaways": [
+        "Reported by Free Malaysia Today (4 Dec 2026).",
+        "Tap 'Read Full News Article' below for complete coverage and official statements."
+      ],
+      "sourceName": "Free Malaysia Today",
+      "sourceUrl": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/04/datuk-bandar-gps-wakil-rakyat-dap-4-penggal-saling-bidas-soal-masa-depan-pending",
+      "readTime": "2 min read",
+      "id": 17
+    },
+    {
+      "date": "2026-12-04",
+      "dateLabel": "4 Dec 2026",
+      "category": "Diplomacy & National",
+      "tag": "Malaysia",
+      "headline": "Malaysia has too much palm oil - The Star",
+      "summary": "Malaysia has too much palm oil The Star",
+      "takeaways": [
+        "Reported by The Star (4 Dec 2026).",
+        "Tap 'Read Full News Article' below for complete coverage and official statements."
+      ],
+      "sourceName": "The Star",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQa2pRazBTeHpaOHRkc1VsT25nblAzcDZsSXRRbTdWOE1tX19CYzZyU2dLV1hCejdYbWJxdFpMSGtzakh4YkJ4cTVaWVdob1hycUpWNEg4S1BqWWNRQXNhQzlLblI5RVB5TGpOUk5FcDYwaGNUNGFfN0I4OG14QkRyTGNtMTk5VXVmZVpDZzFZQjZWQkhJaHc?oc=5",
+      "readTime": "2 min read",
+      "id": 18
+    },
+    {
+      "date": "2026-12-04",
+      "dateLabel": "4 Dec 2026",
+      "category": "Diplomacy & National",
+      "tag": "Malaysia",
+      "headline": "Malaysia’s cyber resilience at risk amid communication failures - The Malaysian Reserve",
+      "summary": "Malaysia’s cyber resilience at risk amid communication failures The Malaysian Reserve",
+      "takeaways": [
+        "Reported by The Malaysian Reserve (4 Dec 2026).",
+        "Tap 'Read Full News Article' below for complete coverage and official statements."
+      ],
+      "sourceName": "The Malaysian Reserve",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcVhlRXR4YU96SmhLMVh4d2xjYWV1LTFmMmcxNHFHOUJ1VGNFbjl1NUczVERBX2M3RTA3RHBaTC0yeWdQSDIxMF9FSmdoTUE4clBxYlQzOTRlWjVaUE54UHBDeFF6OTdjQVE1UnBfNV9MT1lGR0cxVFdlOHV4UGpnLXFFQVJKQWxJNkx3QVVUVUdDYng0WElCYXJkaGRhLW44dkw5STFCbEhzQQ?oc=5",
+      "readTime": "2 min read",
+      "id": 19
+    },
+    {
+      "date": "2026-12-04",
+      "dateLabel": "4 Dec 2026",
+      "category": "Diplomacy & National",
+      "tag": "Malaysia",
+      "headline": "Malaysia must look beyond the White House - Free Malaysia Today",
+      "summary": "Malaysia must look beyond the White House Free Malaysia Today",
+      "takeaways": [
+        "Reported by Free Malaysia Today (4 Dec 2026).",
+        "Tap 'Read Full News Article' below for complete coverage and official statements."
+      ],
+      "sourceName": "Free Malaysia Today",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYTFGZFE4ZFNjekxIemNSSkxKaTc3Y0djdXdkY2JpTU9mZFd4NkUyN0NTd2dESVZyOVJUT09pQXlQZkR2MlFkYVoyUHJSdEJjTzBfVzVVcTQ5REE1M3pMRzYzVmVPS2k5S1lCVEJlMlZPcTItRVN4eHViT3Vsak9JTkZiMjBWWTJUSVpkQzN1NURkbm5oUzRVSFVaV09SUGhxTDlscDF3?oc=5",
+      "readTime": "2 min read",
+      "id": 20
+    },
+    {
+      "date": "2026-12-04",
+      "dateLabel": "4 Dec 2026",
+      "category": "Diplomacy & National",
+      "tag": "Malaysia",
+      "headline": "UNICEF TEAM - UNICEF",
+      "summary": "UNICEF TEAM UNICEF",
+      "takeaways": [
+        "Reported by UNICEF (4 Dec 2026).",
+        "Tap 'Read Full News Article' below for complete coverage and official statements."
+      ],
+      "sourceName": "UNICEF",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE51TWNqVlU3dEl5S1BHRE9laEFieEluZWtIeHhGM1RjYTEyVTNwQy13TjQzc3pmTkpCU09HV1pwTUlNUEo2ZFh1U19hbC14NUJpdE1SNUh3?oc=5",
+      "readTime": "2 min read",
+      "id": 21
+    },
+    {
+      "date": "2026-12-04",
+      "dateLabel": "4 Dec 2026",
+      "category": "Diplomacy & National",
+      "tag": "Malaysia",
+      "headline": "Shell takes FID on Malaysia gas field cluster development - Oil & Gas Journal",
+      "summary": "Shell takes FID on Malaysia gas field cluster development Oil & Gas Journal",
+      "takeaways": [
+        "Reported by Oil & Gas Journal (4 Dec 2026).",
+        "Tap 'Read Full News Article' below for complete coverage and official statements."
+      ],
+      "sourceName": "Oil & Gas Journal",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMDZ0SlQyWHB3djBGVC1udl9mNXJkUjg3NDdibjFKM2tONG9qYzVPN0lXYWMxbEx2dkd1ZGJUOERvcjU0SnVra01BY1pUZDQ4cTR4REVVSHVWNjhVNTlBVEVINDJJUW5xRjJFaUJVVUF3c1lzeTZmUFNNS1FKeFhoNlV3OWdXRHd1Z1lvb0FLbWdRR09Cb1JMNlV3X0JnRThOOHlsYnllcE9YejJGajlibXhMTFhsZw?oc=5",
+      "readTime": "2 min read",
+      "id": 22
+    },
+    {
+      "date": "2026-12-04",
+      "dateLabel": "4 Dec 2026",
+      "category": "Diplomacy & National",
+      "tag": "Malaysia",
+      "headline": "Sarawak Shell sanctions Teja/Pepulut gas project offshore Malaysia - Offshore Magazine",
+      "summary": "Sarawak Shell sanctions Teja/Pepulut gas project offshore Malaysia Offshore Magazine",
+      "takeaways": [
+        "Reported by Offshore Magazine (4 Dec 2026).",
+        "Tap 'Read Full News Article' below for complete coverage and official statements."
+      ],
+      "sourceName": "Offshore Magazine",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPMC16MG01OG5qY3hwcXJOWlpqcWt0VVJGbEJlOUNfOU1RS05pamdLUUhRZnYwMm4tdWpWRWtYNjc0SXdrYVdtT2tMNzkxbWRzXzZPWmQ4S0lFbTZHZV8tTERaUl9pOFJfQzZHTkNJYU9USDZJMVc2cmlweTJ3UGUxNGRPSmVWVlJxem5xNU5wejFRYWxhOWNWdFFjTUhiRDh4MER4UnZpN2Q2ZnRkS1BhWW5GQ0lGWWFJWkN5MTlGcmNJWjhMNXpTcFY4ZHM0V24wNHdTek9aOVU?oc=5",
+      "readTime": "2 min read",
+      "id": 23
+    },
+    {
+      "date": "2026-12-04",
+      "dateLabel": "4 Dec 2026",
+      "category": "Diplomacy & National",
+      "tag": "Malaysia",
+      "headline": "Malaysia Under a Cloud - The Diplomat – Asia-Pacific Current Affairs Magazine",
+      "summary": "Malaysia Under a Cloud The Diplomat – Asia-Pacific Current Affairs Magazine",
+      "takeaways": [
+        "Reported by The Diplomat – Asia-Pacific Current Affairs Magazine (4 Dec 2026).",
+        "Tap 'Read Full News Article' below for complete coverage and official statements."
+      ],
+      "sourceName": "The Diplomat – Asia-Pacific Current Affairs Magazine",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9NNG9vcHVScmlGYm04eXpiWnpBS3l5bHByci1jTW5KNmxPaGJPYlRSZGE2QmtDb0hENjMyTWcwZW56LVlmdnhVYTdGbkRueDBHTGFvZ3ZRTFV1dmNFYXpRc29nNTdHQQ?oc=5",
+      "readTime": "2 min read",
+      "id": 24
+    },
     {
       "date": "2026-12-03",
       "dateLabel": "3 Dec 2026",
@@ -53,7 +437,7 @@
       "sourceName": "Malay Mail",
       "sourceUrl": "https://www.malaymail.com/news/malaysia/2026/12/02/spm-leak-suspect-has-child-sitting-for-2026-exams-say-perak-police/245694",
       "readTime": "2 min read",
-      "id": 1
+      "id": 25
     },
     {
       "date": "2026-12-03",
@@ -69,7 +453,7 @@
       "sourceName": "Malay Mail",
       "sourceUrl": "https://www.malaymail.com/news/malaysia/2026/12/02/sabah-governor-musa-amans-lawyers-issue-letter-of-demand-to-the-edge-over-pan-borneo-article/245693",
       "readTime": "2 min read",
-      "id": 2
+      "id": 26
     },
     {
       "date": "2026-12-03",
@@ -85,7 +469,7 @@
       "sourceName": "Malay Mail",
       "sourceUrl": "https://www.malaymail.com/news/malaysia/2026/12/02/macc-probes-possible-corruption-abuse-of-power-in-rm483m-rmaf-drug-smuggling-case/245690",
       "readTime": "2 min read",
-      "id": 3
+      "id": 27
     },
     {
       "date": "2026-12-03",
@@ -101,7 +485,7 @@
       "sourceName": "Malay Mail",
       "sourceUrl": "https://www.malaymail.com/news/malaysia/2026/12/02/malaysian-armed-forces-launch-internal-clean-up-tighten-base-security-after-rm483m-drug-bust/245688",
       "readTime": "2 min read",
-      "id": 4
+      "id": 28
     },
     {
       "date": "2026-12-03",
@@ -117,7 +501,7 @@
       "sourceName": "Malay Mail",
       "sourceUrl": "https://www.malaymail.com/news/malaysia/2026/12/02/rmaf-sets-up-internal-probe-into-rm483m-drug-smuggling-case-officers-face-military-court-if-guilty/245689",
       "readTime": "2 min read",
-      "id": 5
+      "id": 29
     },
     {
       "date": "2026-12-03",
@@ -133,7 +517,7 @@
       "sourceName": "Malay Mail",
       "sourceUrl": "https://www.malaymail.com/news/malaysia/2026/12/02/spm-paper-leak-affected-candidates-to-resit-exams-from-jan-11-to-21/245686",
       "readTime": "2 min read",
-      "id": 6
+      "id": 30
     },
     {
       "date": "2026-12-03",
@@ -149,7 +533,7 @@
       "sourceName": "Malay Mail",
       "sourceUrl": "https://www.malaymail.com/news/money/2026/12/02/nigerias-richest-man-dangote-eyes-worlds-biggest-refinery-after-historic-ipo/245624",
       "readTime": "2 min read",
-      "id": 7
+      "id": 31
     },
     {
       "date": "2026-12-03",
@@ -165,7 +549,7 @@
       "sourceName": "Malay Mail",
       "sourceUrl": "https://www.malaymail.com/news/money/2026/12/02/ringgit-ends-lower-vs-greenback-on-cautious-sentiment-ahead-of-fomc-meeting/245683",
       "readTime": "2 min read",
-      "id": 8
+      "id": 32
     },
     {
       "date": "2026-12-03",
@@ -181,7 +565,7 @@
       "sourceName": "Malay Mail",
       "sourceUrl": "https://www.malaymail.com/news/money/2026/12/02/bursa-malaysia-ends-lower-as-buying-interest-shifts-to-small-cap-stocks/245674",
       "readTime": "2 min read",
-      "id": 9
+      "id": 33
     },
     {
       "date": "2026-12-03",
@@ -197,7 +581,7 @@
       "sourceName": "Malay Mail",
       "sourceUrl": "https://www.malaymail.com/news/money/2026/12/02/how-nvidia-is-still-minting-money-despite-losing-over-us1t-in-value-and-the-jensen-huang-scandal/245661",
       "readTime": "2 min read",
-      "id": 10
+      "id": 34
     },
     {
       "date": "2026-12-03",
@@ -213,7 +597,7 @@
       "sourceName": "Malay Mail",
       "sourceUrl": "https://www.malaymail.com/news/money/2026/12/02/praying-for-the-collapse-of-rupiah-indonesian-president-prabowo-lashes-out-as-currency-sinks-to-record-low/245615",
       "readTime": "2 min read",
-      "id": 11
+      "id": 35
     },
     {
       "date": "2026-12-03",
@@ -229,7 +613,7 @@
       "sourceName": "Free Malaysia Today",
       "sourceUrl": "https://www.freemalaysiatoday.com/category/world/2026/12/03/trump-clears-syria-for-military-assistance-in-latest-diplomatic-shift",
       "readTime": "2 min read",
-      "id": 12
+      "id": 36
     },
     {
       "date": "2026-12-03",
@@ -245,7 +629,7 @@
       "sourceName": "Free Malaysia Today",
       "sourceUrl": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/03/pelaburan-stesen-janakuasa-battersea-jana-pulangan-245-juta-kata-mof",
       "readTime": "2 min read",
-      "id": 13
+      "id": 37
     },
     {
       "date": "2026-12-03",
@@ -261,7 +645,7 @@
       "sourceName": "Free Malaysia Today",
       "sourceUrl": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/02/zahid-sedia-beri-keterangan-bantu-siasatan-berkait-projek-jalan-luar-bandar",
       "readTime": "2 min read",
-      "id": 14
+      "id": 38
     },
     {
       "date": "2026-12-03",
@@ -277,7 +661,7 @@
       "sourceName": "Free Malaysia Today",
       "sourceUrl": "https://www.freemalaysiatoday.com/category/nation/2026/12/02/zahid-open-to-being-questioned-in-probe-into-rural-road-spending",
       "readTime": "2 min read",
-      "id": 15
+      "id": 39
     },
     {
       "date": "2026-12-03",
@@ -293,7 +677,7 @@
       "sourceName": "Free Malaysia Today",
       "sourceUrl": "https://www.freemalaysiatoday.com/category/world/2026/12/02/ford-recalls-800-000-suvs-after-deaths-linked-to-exhaust-leaks",
       "readTime": "2 min read",
-      "id": 16
+      "id": 40
     },
     {
       "date": "2026-12-03",
@@ -309,7 +693,7 @@
       "sourceName": "Free Malaysia Today",
       "sourceUrl": "https://www.freemalaysiatoday.com/category/nation/2026/12/02/gps-s-tiang-seeks-putrajaya-s-help-for-rm14mil-drainage-project-in-pelawan",
       "readTime": "2 min read",
-      "id": 17
+      "id": 41
     },
     {
       "date": "2026-12-03",
@@ -325,7 +709,7 @@
       "sourceName": "The Straits Times",
       "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPMXNJNHJlOFdocWpLeDlBUWN4SElmYVRKMzhjMTduZmI4LVI0TmZSUHVsMDJiZlc5ZFQ4cGo5aS1YemNjUG5YWEp3YXFuWERpNEg3bFUxeHJ4MkdKTm9oZzc3U2J0ZEk3czBxYkI0UURuV3RkOXRPZnlyMjhQTlZMbkRoWmt3ZzFkN0RQV0thajJfVTBhNWh4Xy1SS29USkRLN2xCOWhMR2xCT2Z0eXJVSnItUnhCT3pfTTZLVWlZa29yRDBYaHJn?oc=5",
       "readTime": "2 min read",
-      "id": 18
+      "id": 42
     },
     {
       "date": "2026-12-03",
@@ -341,7 +725,7 @@
       "sourceName": "The Star",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOcUg5UFc5M3VHdVdJQ0pfaVlXazNOMVM2eEQ2SlBTVG5XM2hPY3VjQXNWRXZHalhnd3hiWmd5d2FNNFc3QTBxazBwVHVIbnp5OHdLT1VSU3dqZ1lpeDZfSzN2NHFsdks4aTY4V0tqa05sYzU5MnZNOWFKd245YzliRHZ6MFB4MFgzRVY0VWtWeHhYcWl0cVVGYTZRU1ZjeFlfRk81VVZEZVZKWE5MX01KY25Dd2t6RFRPdXhha2p6QVZqMWZudFJtRW5sZw?oc=5",
       "readTime": "2 min read",
-      "id": 19
+      "id": 43
     },
     {
       "date": "2026-12-03",
@@ -357,7 +741,7 @@
       "sourceName": "Genocide Watch",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOaDJLQU9DTGZpUXNHbzFtcHVVRXJDdUxtVGpHc1MzNGROMHRaZEFXaG1EbEJ5T2oyWkNUMF82MTd4WlpOSlB4VXplV29DeUJSMEdJSVhRMXFHZW9mZmNBekFKaHU0SXh0Y0dNZ1hkLU8yY0FsbGM1Uk94U1ZoRWNTbGxSS2ZUOHRFQkFXOG9OUXhmRlU5Mk9hTmZpVkVobG5Wc2ZJMkNXZ2NiUQ?oc=5",
       "readTime": "2 min read",
-      "id": 20
+      "id": 44
     },
     {
       "date": "2026-12-03",
@@ -373,7 +757,7 @@
       "sourceName": "Bernama",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE90Wk1KNXB2Yy03MzNIbmxlU29QdFdobHNUUHV2b1JCekpFdGdobmtkRUQtc3l2NnFNS1RpWnBhNTE4dEs2bTR1VXpvV2ZvdTd4WWVUS0RJTWdLamdFajlEWVl3d08?oc=5",
       "readTime": "2 min read",
-      "id": 21
+      "id": 45
     },
     {
       "date": "2026-12-03",
@@ -389,7 +773,7 @@
       "sourceName": "The Edge Malaysia",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1BVjJHd2wweGtMVHpWNUZqNHVERlFPT0VKVGpOMV91WXVkVEExODFNWXBnUVB1dFBWUnBlOWVWdVZfSndLVG92ZjVrNE13Mm9B?oc=5",
       "readTime": "2 min read",
-      "id": 22
+      "id": 46
     },
     {
       "date": "2026-12-03",
@@ -405,7 +789,7 @@
       "sourceName": "Ministry of Foreign Affairs Malaysia",
       "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQ1V6LXZHNnFpYU1RWkRLVE5kdGxnQmhOUzVSYTc2QmZISGNPcjBCQlk3T2pSVUpBOFdxTDUtWWViQUVLZmNNMjl0djdvbExlQW1xbk1naUhpMG5RS1JjQlZFbm9icG9MSWtTN2xrU2h2c0lxY2h6dTZHQ0kzbVBkNVVzWTE4UFZPN2ZtbmdrY2g?oc=5",
       "readTime": "2 min read",
-      "id": 23
+      "id": 47
     },
     {
       "date": "2026-12-03",
@@ -421,7 +805,7 @@
       "sourceName": "The Malaysian Reserve",
       "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNFlISk50aWgxSHAtc2RHaklBUndGNlhqcUpKSTJUNHBIc0t0dG15Q1lWU0cxdTNRN1AxXzlYWV9zM3h0M2JsNUl1N2lCRUd3TXZ1a2ozNzF2T2dMcXNGZGQ0dnpwQnZwR1NzalNtNngxME5VQjJHS0NjVEtpQW9IbmZhMkxVNXVZWjNBWDBTUlJ6N0VsNFJRdHhIYUZmTXN4N3JHUFk3VQ?oc=5",
       "readTime": "2 min read",
-      "id": 24
+      "id": 48
     },
     {
       "date": "2026-12-01",
@@ -437,7 +821,7 @@
       "sourceName": "Malay Mail",
       "sourceUrl": "https://www.malaymail.com/news/malaysia/2026/12/01/boy-16-injured-in-alleged-gang-assault-at-klang-restaurant/245558",
       "readTime": "2 min read",
-      "id": 25
+      "id": 49
     },
     {
       "date": "2026-12-01",
@@ -453,7 +837,7 @@
       "sourceName": "Malay Mail",
       "sourceUrl": "https://www.malaymail.com/news/malaysia/2026/12/01/ground-realities-cant-be-learnt-from-social-media-or-statistics-says-pm-at-temu-anwar-session/245554",
       "readTime": "2 min read",
-      "id": 26
+      "id": 50
     },
     {
       "date": "2026-12-01",
@@ -469,7 +853,7 @@
       "sourceName": "Malay Mail",
       "sourceUrl": "https://www.malaymail.com/news/malaysia/2026/12/01/anwar-googles-us15b-investment-reflects-confidence-in-tnbs-ability-to-ensure-reliable-power-supply/245546",
       "readTime": "2 min read",
-      "id": 27
+      "id": 51
     },
     {
       "date": "2026-12-01",
@@ -485,7 +869,7 @@
       "sourceName": "Malay Mail",
       "sourceUrl": "https://www.malaymail.com/news/malaysia/2026/12/01/proposed-rpda-to-make-house-prices-inclusive-of-transfer-costs/245552",
       "readTime": "2 min read",
-      "id": 28
+      "id": 52
     },
     {
       "date": "2026-12-01",
@@ -501,7 +885,7 @@
       "sourceName": "Malay Mail",
       "sourceUrl": "https://www.malaymail.com/news/malaysia/2026/12/01/bill-proposes-expiry-of-criminal-records-for-eligible-first-time-offenders/245553",
       "readTime": "2 min read",
-      "id": 29
+      "id": 53
     },
     {
       "date": "2026-12-01",
@@ -517,7 +901,7 @@
       "sourceName": "Malay Mail",
       "sourceUrl": "https://www.malaymail.com/news/malaysia/2026/12/01/penang-cm-and-two-other-safe-after-car-skids-hits-divider-near-tambun/245548",
       "readTime": "2 min read",
-      "id": 30
+      "id": 54
     },
     {
       "date": "2026-12-01",
@@ -533,7 +917,7 @@
       "sourceName": "Malay Mail",
       "sourceUrl": "https://www.malaymail.com/news/money/2026/12/01/ringgit-closes-lower-against-us-dollar-as-markets-brace-for-possible-fed-rate-hike/245555",
       "readTime": "2 min read",
-      "id": 31
+      "id": 55
     },
     {
       "date": "2026-12-01",
@@ -549,7 +933,7 @@
       "sourceName": "Malay Mail",
       "sourceUrl": "https://www.malaymail.com/news/money/2026/12/01/a-malaysian-avenue-in-uzbekistan-new-tashkent-has-a-us50b-proposition/245540",
       "readTime": "2 min read",
-      "id": 32
+      "id": 56
     },
     {
       "date": "2026-12-01",
@@ -565,7 +949,7 @@
       "sourceName": "Malay Mail",
       "sourceUrl": "https://www.malaymail.com/news/money/2026/12/01/petronas-dagangan-denies-reports-of-additional-rm120m-credit-limit-for-airasia/245538",
       "readTime": "2 min read",
-      "id": 33
+      "id": 57
     },
     {
       "date": "2026-12-01",
@@ -581,7 +965,7 @@
       "sourceName": "Malay Mail",
       "sourceUrl": "https://www.malaymail.com/news/money/2026/12/01/airasia-secures-credit-relief-from-petronas-malaysia-airports-report-claims/245488",
       "readTime": "2 min read",
-      "id": 34
+      "id": 58
     },
     {
       "date": "2026-12-01",
@@ -597,7 +981,7 @@
       "sourceName": "Malay Mail",
       "sourceUrl": "https://www.malaymail.com/news/money/2026/12/01/soaring-hardware-costs-could-accelerate-malaysias-telco-cloud-migration-aws-says/245486",
       "readTime": "2 min read",
-      "id": 35
+      "id": 59
     },
     {
       "date": "2026-12-01",
@@ -613,7 +997,7 @@
       "sourceName": "Free Malaysia Today",
       "sourceUrl": "https://www.freemalaysiatoday.com/category/nation/2026/12/01/over-46-000-undocumented-migrants-repatriated-in-10-months",
       "readTime": "2 min read",
-      "id": 36
+      "id": 60
     },
     {
       "date": "2026-12-01",
@@ -629,7 +1013,7 @@
       "sourceName": "Free Malaysia Today",
       "sourceUrl": "https://www.freemalaysiatoday.com/category/business/2026/12/01/ford-to-end-auto-production-in-germany-in-mid-2028",
       "readTime": "2 min read",
-      "id": 37
+      "id": 61
     },
     {
       "date": "2026-12-01",
@@ -645,7 +1029,7 @@
       "sourceName": "Free Malaysia Today",
       "sourceUrl": "https://www.freemalaysiatoday.com/category/nation/2026/12/01/firemen-rescue-sk-setia-alam-students-trapped-by-rising-flood-waters",
       "readTime": "2 min read",
-      "id": 38
+      "id": 62
     },
     {
       "date": "2026-12-01",
@@ -661,7 +1045,7 @@
       "sourceName": "Free Malaysia Today",
       "sourceUrl": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/01/2-warga-asing-ditahan-bantu-siasatan-kes-bunuh-di-genting",
       "readTime": "2 min read",
-      "id": 39
+      "id": 63
     },
     {
       "date": "2026-12-01",
@@ -677,7 +1061,7 @@
       "sourceName": "Free Malaysia Today",
       "sourceUrl": "https://www.freemalaysiatoday.com/category/world/2026/12/01/xi-tells-north-korea-s-kim-he-has-china-s-steadfast-support",
       "readTime": "2 min read",
-      "id": 40
+      "id": 64
     },
     {
       "date": "2026-12-01",
@@ -693,7 +1077,7 @@
       "sourceName": "Free Malaysia Today",
       "sourceUrl": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/01/sisa-konkrit-batu-dan-botol-antara-punca-banjir-kilat-sentul-jelas-yeoh",
       "readTime": "2 min read",
-      "id": 41
+      "id": 65
     },
     {
       "date": "2026-12-01",
@@ -709,7 +1093,7 @@
       "sourceName": "Liverpool FC",
       "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPa3NjWjV0V0c1T0M0VVRlS1J1Ukg0RzA2ZnA4bFZHdFN2U0dWN0R0V29DOERuRmNVbVdObFVWS1FIYlpCbnR2NUJldkxfR3RLWVpXSm05b192MURqVDVjT1FUei1QUUJSeUVlYmxGcmkzNUNPbTI5UjZUMWxxZENKX0M4NjNrcTlNbjFsUFI0S3F2MG8?oc=5",
       "readTime": "2 min read",
-      "id": 42
+      "id": 66
     },
     {
       "date": "2026-12-01",
@@ -725,7 +1109,7 @@
       "sourceName": "BernamaBiz",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE85REgxZVRCTTlmWG1rM2RRYWdLeWw5TGdNNDFHWUZEQnZIQm5CQWpIeWVTZFZOOEh1QlZKWENmSGNMTGtVWXNxS1ljYlYydXh3S1NIYXpxdVgzUQ?oc=5",
       "readTime": "2 min read",
-      "id": 43
+      "id": 67
     },
     {
       "date": "2026-12-01",
@@ -741,7 +1125,7 @@
       "sourceName": "The Edge Malaysia",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9zcWpneEpYb1dEVGdGWDlsTmxjYmxORGt3R09lTF9qNEx4VzluUFQwU3FmRmVDVFk0dENpNjFEMVZJYVg1SWozSTRvMW12ZWtQ?oc=5",
       "readTime": "2 min read",
-      "id": 44
+      "id": 68
     },
     {
       "date": "2026-12-01",
@@ -757,7 +1141,7 @@
       "sourceName": "The Star",
       "sourceUrl": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNMWkxRXZwN0I0SU95b0RIQ0dMNWZZSXFIbXYwVXlrbm43Yld5ZkpKbC1zbzV1N2pLdUtOdlp3b3JMX2pKTnE3Szd4THd5WW1ENUxKMVRsVUl3TmVtWmJvSGNqNUxrSXhVUV9tbHhQbDN5NEVEZE1rdU9sRFFpa19WTkVyRjA5d3JMd2JKM3JjLTJDenhJeG5maWdvOGtyMUJlRDFpXzZWRnlGdHkxSFJhUEpjZlJMVG5MX3dzd0RyeHZYV29XYjBrVU56ZDJsN0dWY3J6Q0pWM1VmeW9PUjI4?oc=5",
       "readTime": "2 min read",
-      "id": 45
+      "id": 69
     },
     {
       "date": "2026-12-01",
@@ -773,7 +1157,7 @@
       "sourceName": "Law.asia",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE14QU9hLTlBVHZDcXhEdmpZbmxTWXNSTUFWZXBwSGhGQmU4VU11UDFpLXBfcFpCMG5MQjc3aEk2WFpsY0VUU2YyODBOUW04Nl9CeW93?oc=5",
       "readTime": "2 min read",
-      "id": 46
+      "id": 70
     },
     {
       "date": "2026-12-01",
@@ -789,7 +1173,7 @@
       "sourceName": "Ministry of Foreign Affairs Malaysia",
       "sourceUrl": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPNUJNRE5iN1V2R2tCX1VsV1QtcFN5T0NNRnFRMEhaZDBoVC1iMUxwTlU1VjNlQmZucVhYNlBtV01OdHRCd2FPQm5EVmNBSHdVNUYzN0lxTXBZWVJqM2NWYzdSaGYwYTZ3M2F4UmNucFpFYnRHXzJ4ZTZESmJTYXBQbG93Qmx0TlpJMnB2UkItM29fcmVpOFdCUDhKeU53SzZXRzBwZUI2WFRlbl9SRnF2MlljNVNDeEItLUFtV1dKRHBfVG5rTjIwWkFFclZPbFRBLTZ3S25ndlo?oc=5",
       "readTime": "2 min read",
-      "id": 47
+      "id": 71
     },
     {
       "date": "2026-12-01",
@@ -805,7 +1189,7 @@
       "sourceName": "Anadolu Ajansı",
       "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxON0ZEQmM3UVBHUGlQOXNVMDQzOVhSYUFKcjhCMmxJUkxRbnRiODZ2OHRKMDVFdUp5N3BDb19kQnp0emZPdEIwYTRRQ1ZCRjlLUl9BOTB2ZVNGSlBseUZ3cmJFR3UwbE1obno3UjFYYk5ncFNleUZoZW1uV3hYbjliXzRhcXlkUmpLeXhFMW9IVkNBQ1E5cWY3akR2a2piLS1sVDVUb1NrS0RKYXJBMHRGSGd4WWVmVWNoMkM2Rw?oc=5",
       "readTime": "2 min read",
-      "id": 48
+      "id": 72
     },
     {
       "date": "2026-11-30",
@@ -821,7 +1205,7 @@
       "sourceName": "Malay Mail",
       "sourceUrl": "https://www.malaymail.com/news/malaysia/2026/11/30/bn-makes-case-for-gst-comeback-says-sst-hides-costs-from-consumers/245361",
       "readTime": "2 min read",
-      "id": 49
+      "id": 73
     },
     {
       "date": "2026-11-30",
@@ -837,7 +1221,7 @@
       "sourceName": "Malay Mail",
       "sourceUrl": "https://www.malaymail.com/news/malaysia/2026/11/30/new-housing-projects-face-tighter-flood-control-requirements-under-proposed-kpkt-guidelines/245357",
       "readTime": "2 min read",
-      "id": 50
+      "id": 74
     },
     {
       "date": "2026-11-30",
@@ -853,7 +1237,7 @@
       "sourceName": "Malay Mail",
       "sourceUrl": "https://www.malaymail.com/news/malaysia/2026/11/30/malaysias-fuel-supply-secure-into-early-next-year-says-deputy-minister/245355",
       "readTime": "2 min read",
-      "id": 51
+      "id": 75
     },
     {
       "date": "2026-11-30",
@@ -869,7 +1253,7 @@
       "sourceName": "Malay Mail",
       "sourceUrl": "https://www.malaymail.com/news/malaysia/2026/11/30/bukit-jalil-study-on-high-density-development-traffic-congestion-due-by-march-2027/245353",
       "readTime": "2 min read",
-      "id": 52
+      "id": 76
     },
     {
       "date": "2026-11-30",
@@ -885,7 +1269,7 @@
       "sourceName": "Malay Mail",
       "sourceUrl": "https://www.malaymail.com/news/malaysia/2026/11/30/experienced-workers-could-get-higher-pay-through-recognition-of-specialised-skills-says-higher-education-minister/245352",
       "readTime": "2 min read",
-      "id": 53
+      "id": 77
     },
     {
       "date": "2026-11-30",
@@ -901,7 +1285,7 @@
       "sourceName": "Malay Mail",
       "sourceUrl": "https://www.malaymail.com/news/malaysia/2026/11/30/sabahs-kkia-terminal-2-to-become-cargo-hub-as-airport-expansion-targets-2028-completion/245350",
       "readTime": "2 min read",
-      "id": 54
+      "id": 78
     },
     {
       "date": "2026-11-30",
@@ -917,7 +1301,7 @@
       "sourceName": "Malay Mail",
       "sourceUrl": "https://www.malaymail.com/news/money/2026/11/30/mah-sing-posts-stronger-3q-earnings-as-revenue-climbs-11pc/245360",
       "readTime": "2 min read",
-      "id": 55
+      "id": 79
     },
     {
       "date": "2026-11-30",
@@ -933,7 +1317,7 @@
       "sourceName": "Malay Mail",
       "sourceUrl": "https://www.malaymail.com/news/money/2026/11/29/niger-military-government-sanctions-chinese-oil-giant/245259",
       "readTime": "2 min read",
-      "id": 56
+      "id": 80
     },
     {
       "date": "2026-11-30",
@@ -949,7 +1333,7 @@
       "sourceName": "Malay Mail",
       "sourceUrl": "https://www.malaymail.com/news/money/2026/11/29/opec-braces-for-difficult-2027-oil-output-talks/245247",
       "readTime": "2 min read",
-      "id": 57
+      "id": 81
     },
     {
       "date": "2026-11-30",
@@ -965,7 +1349,7 @@
       "sourceName": "Malay Mail",
       "sourceUrl": "https://www.malaymail.com/news/money/2026/11/28/bursa-malaysia-braces-for-data-heavy-week-eyes-year-end-buying/245093",
       "readTime": "2 min read",
-      "id": 58
+      "id": 82
     },
     {
       "date": "2026-11-30",
@@ -981,7 +1365,7 @@
       "sourceName": "Malay Mail",
       "sourceUrl": "https://www.malaymail.com/news/money/2026/11/28/ringgit-faces-limited-upside-in-week-ahead-on-hawkish-fed-bets/245092",
       "readTime": "2 min read",
-      "id": 59
+      "id": 83
     },
     {
       "date": "2026-11-30",
@@ -997,7 +1381,7 @@
       "sourceName": "Free Malaysia Today",
       "sourceUrl": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/11/30/ssr-beras-rendah-malaysia-terdedah-risiko-bekalan-global",
       "readTime": "2 min read",
-      "id": 60
+      "id": 84
     },
     {
       "date": "2026-11-30",
@@ -1013,7 +1397,7 @@
       "sourceName": "Free Malaysia Today",
       "sourceUrl": "https://www.freemalaysiatoday.com/category/nation/2026/11/30/mma-wants-pac-probe-into-non-delivery-of-475-ambulances",
       "readTime": "2 min read",
-      "id": 61
+      "id": 85
     },
     {
       "date": "2026-11-30",
@@ -1029,7 +1413,7 @@
       "sourceName": "Free Malaysia Today",
       "sourceUrl": "https://www.freemalaysiatoday.com/category/nation/2026/11/30/amri-s-family-faced-repeated-obstructions-in-pursuit-of-justice-court-told",
       "readTime": "2 min read",
-      "id": 62
+      "id": 86
     },
     {
       "date": "2026-11-30",
@@ -1045,7 +1429,7 @@
       "sourceName": "Free Malaysia Today",
       "sourceUrl": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/11/30/kkm-digesa-dedah-penerima-kontrak-ambulans",
       "readTime": "2 min read",
-      "id": 63
+      "id": 87
     },
     {
       "date": "2026-11-30",
@@ -1061,7 +1445,7 @@
       "sourceName": "Free Malaysia Today",
       "sourceUrl": "https://www.freemalaysiatoday.com/category/nation/2026/11/30/bn-proposes-initial-gst-rate-of-3-4",
       "readTime": "2 min read",
-      "id": 64
+      "id": 88
     },
     {
       "date": "2026-11-30",
@@ -1077,7 +1461,7 @@
       "sourceName": "Free Malaysia Today",
       "sourceUrl": "https://www.freemalaysiatoday.com/category/nation/2026/11/30/govt-urges-nvidia-to-be-transparent-about-megaspeed",
       "readTime": "2 min read",
-      "id": 65
+      "id": 89
     },
     {
       "date": "2026-11-30",
@@ -1093,7 +1477,7 @@
       "sourceName": "The Star",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQTYyd1Bidm9YTU41aVBXV1M1elh1Q054TlhhXzdhb2wxVGpmTC0xQ1Z6ZmZkbHhPTWFqbGNDLVBCVlNnU0ZPdUtfX210QmFERlB3Y3R4U05CbnNDS2lDb2xBS3lpU1ZoSjJQWVRyc3Q3MWotTUFNSWpNNzN4TXVHMzJQbUhqT194UTZHdG1rekNHTm45MG9sVHFaLTdHU0NZYk4ySUpCb2RsUQ?oc=5",
       "readTime": "2 min read",
-      "id": 66
+      "id": 90
     },
     {
       "date": "2026-11-30",
@@ -1109,7 +1493,7 @@
       "sourceName": "The Edge Malaysia",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE93RWduenZ5SjVyQTRvaVB3eTVaYkF4SFRTX25FdUJROUVCa3ZJLU9pbDBsdndYdS1JZVVVTER5N2VFaXpUX2dYZUhYSTd1ekl5?oc=5",
       "readTime": "2 min read",
-      "id": 67
+      "id": 91
     },
     {
       "date": "2026-11-30",
@@ -1125,7 +1509,7 @@
       "sourceName": "South China Morning Post",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcjBwb1AzLW5XTHNROWNiN2dUcnllOElhYnRRLVhEQ1FVdmlBZ0ZaR0toLXRJZEZqRmxNb2pURWJFTWZRelBzX2pWZjZ6RUs1NkFRdDg2bWpsbTBPSVcwZVg5UVRtMzZVUko0NXN3RkdSSVZudmZTSFhkenZ5NDF2bWZoRjBoWXNzbTdKU1J4U3BxRmY2czMyUHFEcHVxUXdzWWhQR2VJcUV2RFNvMnVwSGhGdXIzZVNpWEgw0gG7AUFVX3lxTE9kekE4Mmdxc2dUWVhWN0lsYmQxa0lLVnA5N3M1aEpXRUozelBiUlJtVkNCM0ozRkMtRFBqbFhOdkQ2V0hGQ3MwTVktaWlPemtmLTJDLXhZWV84bndzMUQwWVBrTEFibG5YWWx2QnU0Q1l5SERtVFhOMFpTYkp1T1ktWW5lcUVMeVc2TFpyMmpLdVB6R2VHalV1OHg2MzdkZFVvNDhqQVBHZDZpYlp0Qm1Zakd2TjMxMmRaY1U?oc=5",
       "readTime": "2 min read",
-      "id": 68
+      "id": 92
     },
     {
       "date": "2026-11-30",
@@ -1141,7 +1525,7 @@
       "sourceName": "NST Online",
       "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQT0FOXzNKTDBaMUNTb1M1bzVrQTJIV29UM2xhSlJqNElKWHE3ZXJtaWhIVUs3TFJ0a1Z5Rk5vWnR0eWRLdVFGUDBSelJtc095XzI4ZHZmbEp4ZUxJWWNFU0dNT2RaLUJNNjFKYk5oX05JQzhxNGZycFJaemJ5cEpsMmo4bk9QV1o3MDNib3B0ZGpsOUJFYVpIeEhSOXJTTHJwMVFQaXhrRUQwYUZiQUw0UNIBtgFBVV95cUxORU5LSlhNb3VZcmdKdFdBYmxBQWpqVWZ2NjYwUmVkMjNSTWd3cFRhUlp1ZkpxeHprVWhGNDB5SURtTnExakE0YTJoejgzTmhBbWZFekxhSk5kV2hhdU1EeGduVUVWZUdmSVhNMFB0YnExNVlqbEozcWNhcjRmSDRSYVdrYjZPNU9LQk1ZTGQxSnVCZURadGw2QkRuTUM1MGlQM29vSXpiYUhZZ0xsNHJodUZqU2lqUQ?oc=5",
       "readTime": "2 min read",
-      "id": 69
+      "id": 93
     },
     {
       "date": "2026-11-30",
@@ -1157,7 +1541,7 @@
       "sourceName": "BernamaBiz",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1VOFZ2cUR1TUgyenItTTBvbjBGWkMwbTg1UjNrWkNBTDZUZVVJNEhYV0I5ZG95aDNiTDVaYndIMGloQkd4bGRBRTZOY0ROMTVBN2libE9LX21mUQ?oc=5",
       "readTime": "2 min read",
-      "id": 70
+      "id": 94
     },
     {
       "date": "2026-11-30",
@@ -1173,7 +1557,7 @@
       "sourceName": "Malay Mail",
       "sourceUrl": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOY2E0ZDBXMm8wNjZnUmFLQkE1aGRtZkdhY0JxN09SNnhvSTFuRndES1ZUUVdCNmhXWDFGZS1nV08yTTJweXg3Y2NWSVpYS3AtSEVGYThFUmJwRmJOYWhVdmM1TzEyZ3B0Y1hZb3V3MTdwcmRYWjBadEtWUGJmTzZtbk9KOURGcUM1ay1vSkVKYVJtakFUWkdXeFR1VGZzY05hVkZWanJfTUVoYmpjNWFQMVNXU2JGTzJwWEh2ajlhb2F6UEppQnpKbnRVLXh5UGNzRS1HRmZteXlzX3V4SUNKRkVMVk11ZF9OMVVZ0gHwAUFVX3lxTFA4STNsZ0xHdUxGMUk0Mm5wZUYzTzRYS051VVpiYWd0eG12b0t0ZXk5RFhqUXVLcGpjeFloTllLZFkzSmtCeEQ5SV9zeVdwdGhrZkRiX05PazZMMU14VVpiLUE2RW9vVE5qSk1iWi1VdURpTUZaRGM2YWZOUE9faW5tTHlvc2ZhY1k2aWN0eS16U0dfQVRqRkZMbkJUTjRJNWppWjV1cHhoX2JRbHphSnZ0STV3LVI2UUdEMTZCU0VZZkZKSjVKNFpuWVV4NlRHanctVnI0ZnNZRGZ5akhobHplU09tNzBhS2hnWWJMRzR0bg?oc=5",
       "readTime": "2 min read",
-      "id": 71
+      "id": 95
     },
     {
       "date": "2026-11-29",
@@ -1189,7 +1573,7 @@
       "sourceName": "Malay Mail",
       "sourceUrl": "https://www.malaymail.com/news/malaysia/2026/11/29/moh-introduces-guidelines-to-protect-patients-aurat-during-medical-procedures/245234",
       "readTime": "2 min read",
-      "id": 72
+      "id": 96
     },
     {
       "date": "2026-11-29",
@@ -1205,7 +1589,7 @@
       "sourceName": "Malay Mail",
       "sourceUrl": "https://www.malaymail.com/news/malaysia/2026/11/29/govt-studying-flood-aid-mechanism-for-pondok-tahfiz-institutions-says-dpm-zahid/245233",
       "readTime": "2 min read",
-      "id": 73
+      "id": 97
     },
     {
       "date": "2026-11-29",
@@ -1221,7 +1605,7 @@
       "sourceName": "Malay Mail",
       "sourceUrl": "https://www.malaymail.com/news/malaysia/2026/11/29/sarawak-polls-two-police-reports-filed-19-permit-applications-received-as-campaign-kicks-off/245232",
       "readTime": "2 min read",
-      "id": 74
+      "id": 98
     },
     {
       "date": "2026-11-29",
@@ -1237,7 +1621,7 @@
       "sourceName": "Malay Mail",
       "sourceUrl": "https://www.malaymail.com/news/malaysia/2026/11/29/anwar-malaysia-must-stay-alert-as-mossad-activity-triples-with-israel-linked-land-buys-in-phuket-and-bangkok/245231",
       "readTime": "2 min read",
-      "id": 75
+      "id": 99
     },
     {
       "date": "2026-11-29",
@@ -1253,7 +1637,7 @@
       "sourceName": "Malay Mail",
       "sourceUrl": "https://www.malaymail.com/news/malaysia/2026/11/29/dap-pushes-to-synchronise-penang-election-with-ge16-as-federal-polls-loom/245230",
       "readTime": "2 min read",
-      "id": 76
+      "id": 100
     },
     {
       "date": "2026-11-29",
@@ -1269,7 +1653,7 @@
       "sourceName": "Malay Mail",
       "sourceUrl": "https://www.malaymail.com/news/malaysia/2026/11/29/metmalaysia-updates-sunday-storm-alert-as-thunderstorms-spread-across-nine-states/245229",
       "readTime": "2 min read",
-      "id": 77
+      "id": 101
     },
     {
       "date": "2026-11-29",
@@ -1285,7 +1669,7 @@
       "sourceName": "Malay Mail",
       "sourceUrl": "https://www.malaymail.com/news/money/2026/11/28/maritime-network-calls-for-tougher-port-enforcement-stricter-cargo-checks/245174",
       "readTime": "2 min read",
-      "id": 78
+      "id": 102
     },
     {
       "date": "2026-11-29",
@@ -1301,7 +1685,7 @@
       "sourceName": "Malay Mail",
       "sourceUrl": "https://www.malaymail.com/news/money/2026/11/28/wall-street-ends-higher-after-volatile-week/245060",
       "readTime": "2 min read",
-      "id": 79
+      "id": 103
     },
     {
       "date": "2026-11-29",
@@ -1317,7 +1701,7 @@
       "sourceName": "Malay Mail",
       "sourceUrl": "https://www.malaymail.com/news/money/2026/11/28/openai-hits-back-at-apple-with-trade-secrets-countersuit/245050",
       "readTime": "2 min read",
-      "id": 80
+      "id": 104
     },
     {
       "date": "2026-11-29",
@@ -1333,7 +1717,7 @@
       "sourceName": "Free Malaysia Today",
       "sourceUrl": "https://www.freemalaysiatoday.com/category/nation/2026/11/29/anwar-warns-of-mossad-activities-in-neighbouring-countries",
       "readTime": "2 min read",
-      "id": 81
+      "id": 105
     },
     {
       "date": "2026-11-29",
@@ -1349,7 +1733,7 @@
       "sourceName": "Free Malaysia Today",
       "sourceUrl": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/11/29/armizan-harap-kerajaan-pusat-segerakan-projek-sabah-southern-madani-link-fasa-1b",
       "readTime": "2 min read",
-      "id": 82
+      "id": 106
     },
     {
       "date": "2026-11-29",
@@ -1365,7 +1749,7 @@
       "sourceName": "Free Malaysia Today",
       "sourceUrl": "https://www.freemalaysiatoday.com/category/nation/2026/11/29/start-sabah-power-grid-project-s-next-phase-immediately-urges-armizan",
       "readTime": "2 min read",
-      "id": 83
+      "id": 107
     },
     {
       "date": "2026-11-29",
@@ -1381,7 +1765,7 @@
       "sourceName": "Free Malaysia Today",
       "sourceUrl": "https://www.freemalaysiatoday.com/category/nation/2026/11/29/explore-financing-for-walkway-on-cross-strait-penang-lrt-says-loke",
       "readTime": "2 min read",
-      "id": 84
+      "id": 108
     },
     {
       "date": "2026-11-29",
@@ -1397,7 +1781,7 @@
       "sourceName": "Free Malaysia Today",
       "sourceUrl": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/11/29/shuhaily-dipindahkan-dari-akps-ke-pejabat-kpn",
       "readTime": "2 min read",
-      "id": 85
+      "id": 109
     },
     {
       "date": "2026-11-29",
@@ -1413,7 +1797,7 @@
       "sourceName": "Free Malaysia Today",
       "sourceUrl": "https://www.freemalaysiatoday.com/category/nation/2026/11/29/shuhaily-transferred-from-akps-to-igp-s-office",
       "readTime": "2 min read",
-      "id": 86
+      "id": 110
     },
     {
       "date": "2026-11-29",
@@ -1429,7 +1813,7 @@
       "sourceName": "The Star",
       "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSl9WOERFWXdWUW56WlN5T05jMXFJeHVjUHBzRUdwY0xiR09vNzJmT3ZFaTlXMmNSWDlkZUV1R1JGb3VlUXZZbkZaOHBoQmRSaElSVFQydW1lNzRxUWxoR1NIekpFbnh5TmlvTTV6RnFwbU1EekdkdnAyakJCdUdZWWkxSXdQMWVLeFdtSmNfcThKYUN2WnVYLS1Nd2Y2S0EzUlJaSy1ya21oLVZQRjcydEh0ZHJqeUtVWUVMVVln?oc=5",
       "readTime": "2 min read",
-      "id": 87
+      "id": 111
     },
     {
       "date": "2026-11-29",
@@ -1445,7 +1829,7 @@
       "sourceName": "Daily Express Malaysia",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQmszQWRsQTdXd2k1cVMxVm9QWVJpOXhYa2JTeXBwTWRpd1kwQ3NEZXR5M1o2ZVpBMXAxRkNQck9BcXBtcUtoWWpQbmlSTkZQMF81OG5zaUs5RmY3YVdwZFhkOHRMa196cEIwcTVXSFUwdFhMTUxVX3hCWGhKaGF5b1ZaSUZNMzU5?oc=5",
       "readTime": "2 min read",
-      "id": 88
+      "id": 112
     },
     {
       "date": "2026-11-29",
@@ -1461,7 +1845,7 @@
       "sourceName": "The Edge Malaysia",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1Xdk53bnZzdzJETzYtbzJPVkplM1dQenNFMnZ0VVVJb3hjQXQ2X0hZWTNKTWExdjV1LXZsN2J3Z0pLLXZ2OWhtVDRLVTJ0RjlU?oc=5",
       "readTime": "2 min read",
-      "id": 89
+      "id": 113
     },
     {
       "date": "2026-11-29",
@@ -1477,7 +1861,7 @@
       "sourceName": "NST Online",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVXNxUW04U3RkNEJES1JfSFdzbVFadmhyR09lQmNQbjVMMTVaVE5Fc24xT3hPMHlzdzl6eHM2d19rWk50a2RPQTFnODZPWUxteUx2ZDdKeVVjd1dvcDFQdkpqVnNKUU5vSkE3UnVGNzNCTWlPQW9TcE43d3dNdXpSZjZ4UUlaUU80NG91T1VnMzZHQlpBRFJEM3ZMd2lRQ0tJdEdNbG1RajBCczRfQUpJSU5CUHRyOVNBTnhB0gHAAUFVX3lxTFBtcGdkX3FrTUZTdUdjQXdCNzlXVzc2RGxCZ3kxN2dKZnVITTVNTndfV0FVdkxZOGFaTVNFcEFFT0pOYlVxR2Y1QlRnOWZ0UVRhc1RzaHY4MnlxaG1mZTFkUzhqQUtObndCYkJjOU9TY2hSVnhjXzJweExkTFMwRElxMldwYnZXdU15WVVGTTkyeXBiT0llSDBVSW5SS0taQkV2VGJhVDRLREUzYlFHNGZGTHFRUklORzRRekJkcDVPVg?oc=5",
       "readTime": "2 min read",
-      "id": 90
+      "id": 114
     },
     {
       "date": "2026-11-29",
@@ -1493,7 +1877,7 @@
       "sourceName": "Bloomberg.com",
       "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVndzM0JKUXJRc0lzSG5iVHZ2dHJqS0hESkkyblRZX29GTTFYYU9BT1RaU2x5SXBDcDU4OWs1MzBjRkp5aXQ0QkhOZkFmX2g5S2l2Qk1kV3kwd2piVFQ5SzZGU2lZdjlNNE5nUWdvUG0zcGxzY3JLLWJNNGRibW1UVWZoODBBSGlEVTlHdmtkTmp2eFN4UDFKNmpkQ1phQ0lXQUJSR1lNQ1B2b25acktOOXpfbVA?oc=5",
       "readTime": "2 min read",
-      "id": 91
+      "id": 115
     },
     {
       "date": "2026-11-29",
@@ -1509,7 +1893,7 @@
       "sourceName": "Bernama",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4tRVJTTUtxVEJEQ2l0Wk1LOE1MSTgtYlpJTTE5NktFZ0dMelhFazh5RURSaWltWkNLbUJMN2dlakRtYnBDREwxUl83c01ubVNxN3U2WGJnb015eUhTMlNteW5SYUY?oc=5",
       "readTime": "2 min read",
-      "id": 92
+      "id": 116
     },
     {
       "date": "2026-11-29",
@@ -1525,7 +1909,7 @@
       "sourceName": "The Malaysian Reserve",
       "sourceUrl": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNRHJzQkt5ZTFpWWZxQ3Rvam03Zm1wa0pybl9qMTFlUTNHMWVzdFlpZjVaRkFSWk5OQ01tb0I0WktudVBYamRzRTV1Zk9HQzZzS2xKNWR0S1Zxb0t3ZkFqZXUyMW1SWFd2amxONTNtUVlFcTEzazRXUmpRUXVlMnZtSDZGTHR4QVdnU2xGREtRRDFwOHZYendESDA0ZGs2aTBVSm1zekNib3ZKeEdzSlNlbEZUbEZWZkQxRWlJNUc0U2lfckJUN0h6NXNRN3puZFcxZTRTQy13dkRCeEZsSnlRV3AtMA?oc=5",
       "readTime": "2 min read",
-      "id": 93
+      "id": 117
     },
     {
       "date": "2026-11-28",
@@ -1541,7 +1925,7 @@
       "sourceName": "Malay Mail",
       "sourceUrl": "https://www.malaymail.com/news/malaysia/2026/11/28/kota-sentosa-deja-vu-two-lawyers-one-seat-daps-chong-chieng-jen-faces-gps-wilfred-yap-10-years-later/245116",
       "readTime": "2 min read",
-      "id": 94
+      "id": 118
     },
     {
       "date": "2026-11-28",
@@ -1557,7 +1941,7 @@
       "sourceName": "Malay Mail",
       "sourceUrl": "https://www.malaymail.com/news/malaysia/2026/11/28/loke-declines-comment-on-anwars-call-to-return-as-transport-minister/245115",
       "readTime": "2 min read",
-      "id": 95
+      "id": 119
     },
     {
       "date": "2026-11-28",
@@ -1573,7 +1957,7 @@
       "sourceName": "Malay Mail",
       "sourceUrl": "https://www.malaymail.com/news/malaysia/2026/11/28/not-just-a-social-activity-ag-says-santuni-madani-programme-bridges-govt-people-gap/245114",
       "readTime": "2 min read",
-      "id": 96
+      "id": 120
     },
     {
       "date": "2026-11-28",
@@ -1589,7 +1973,7 @@
       "sourceName": "Malay Mail",
       "sourceUrl": "https://www.malaymail.com/news/malaysia/2026/11/28/kakus-has-a-john-problem-two-party-presidents-with-the-same-first-name-one-seat/245113",
       "readTime": "2 min read",
-      "id": 97
+      "id": 121
     },
     {
       "date": "2026-11-28",
@@ -1605,7 +1989,7 @@
       "sourceName": "Malay Mail",
       "sourceUrl": "https://www.malaymail.com/news/malaysia/2026/11/28/amir-hamzah-govt-strengthens-glc-glic-cooperation-to-expand-social-protection-as-rm35785m-disbursed-to-133-million-malaysians/245112",
       "readTime": "2 min read",
-      "id": 98
+      "id": 122
     },
     {
       "date": "2026-11-28",
@@ -1621,7 +2005,7 @@
       "sourceName": "Malay Mail",
       "sourceUrl": "https://www.malaymail.com/news/malaysia/2026/11/28/azalina-malaysia-cements-role-as-global-dispute-resolution-hub-after-hosting-cambodia-thailand-talks/245111",
       "readTime": "2 min read",
-      "id": 99
+      "id": 123
     },
     {
       "date": "2026-11-28",
@@ -1637,7 +2021,7 @@
       "sourceName": "Malay Mail",
       "sourceUrl": "https://www.malaymail.com/news/money/2026/11/28/takaful-malaysia-posts-highest-quarterly-profit-in-five-years-declares-205-sen-dividend/245047",
       "readTime": "2 min read",
-      "id": 100
+      "id": 124
     },
     {
       "date": "2026-11-28",
@@ -1653,7 +2037,7 @@
       "sourceName": "Malay Mail",
       "sourceUrl": "https://www.malaymail.com/news/money/2026/11/27/slower-growth-but-no-recession-world-bank-economist-says-global-economy-still-expanding/245042",
       "readTime": "2 min read",
-      "id": 101
+      "id": 125
     },
     {
       "date": "2026-11-28",
@@ -1669,7 +2053,7 @@
       "sourceName": "Malay Mail",
       "sourceUrl": "https://www.malaymail.com/news/money/2026/11/27/ringgit-slips-against-us-dollar-as-west-asia-conflict-fuels-caution/245036",
       "readTime": "2 min read",
-      "id": 102
+      "id": 126
     },
     {
       "date": "2026-11-28",
@@ -1685,7 +2069,7 @@
       "sourceName": "Free Malaysia Today",
       "sourceUrl": "https://www.freemalaysiatoday.com/category/nation/2026/11/28/replace-sedition-act-with-national-harmony-act-says-gobind",
       "readTime": "2 min read",
-      "id": 103
+      "id": 127
     },
     {
       "date": "2026-11-28",
@@ -1701,7 +2085,7 @@
       "sourceName": "Free Malaysia Today",
       "sourceUrl": "https://www.freemalaysiatoday.com/category/business/2026/11/28/global-fashion-brands-shift-orders-from-bangladesh-to-india-amid-unrest",
       "readTime": "2 min read",
-      "id": 104
+      "id": 128
     },
     {
       "date": "2026-11-28",
@@ -1717,7 +2101,7 @@
       "sourceName": "Free Malaysia Today",
       "sourceUrl": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/11/28/anwar-mahu-siasatan-menyeluruh-kes-seludup-dadah-guna-aset-tentera",
       "readTime": "2 min read",
-      "id": 105
+      "id": 129
     },
     {
       "date": "2026-11-28",
@@ -1733,7 +2117,7 @@
       "sourceName": "Free Malaysia Today",
       "sourceUrl": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/11/28/cimb-salur-rm150-juta-bantu-150-000-rakyat-menjelang-2030",
       "readTime": "2 min read",
-      "id": 106
+      "id": 130
     },
     {
       "date": "2026-11-28",
@@ -1749,7 +2133,7 @@
       "sourceName": "Free Malaysia Today",
       "sourceUrl": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/11/28/ini-bukan-soal-nafsu-peribadi-saya-nazri-jawab-wan-saiful",
       "readTime": "2 min read",
-      "id": 107
+      "id": 131
     },
     {
       "date": "2026-11-28",
@@ -1765,7 +2149,7 @@
       "sourceName": "Free Malaysia Today",
       "sourceUrl": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/11/28/139-calon-rebut-baki-53-kerusi-pada-prn-sarawak",
       "readTime": "2 min read",
-      "id": 108
+      "id": 132
     },
     {
       "date": "2026-11-28",
@@ -1781,7 +2165,7 @@
       "sourceName": "BernamaBiz",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE53V3ZxcElEbUFHSGRPUkd2QXYyVlJ1RHpIdHdrUXBwZ1JJNUpqdmtndzAyY3luSHQ3SHdTN2RxTU5nZUJNY0x4N3pQWVRkZXJKSnUzUUNJYVJadw?oc=5",
       "readTime": "2 min read",
-      "id": 109
+      "id": 133
     },
     {
       "date": "2026-11-28",
@@ -1797,7 +2181,7 @@
       "sourceName": "Awani International",
       "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWkY4aVlzYXRJNDRVWGljaDdoY0lETWhXSS1saWZxOG9DMnpmcFhnRFJjaVJ6bS1TSUpqQkR4YlZqQV9TTWVUbFhfdzhNZkROOW8yOUE5c2ktdlo3VzlBVUo4MjhsWXQyVlQyNUFnUThNMi1tWkRkNFZfMG03NFBNWWNxUnV4b0xVMUVpYTlqQUJ0NE94QVp4WmNKcHI0QXQ4OTFSbHF1R1luMnJ6ZExxTEJJNGJ6QQ?oc=5",
       "readTime": "2 min read",
-      "id": 110
+      "id": 134
     },
     {
       "date": "2026-11-28",
@@ -1813,7 +2197,7 @@
       "sourceName": "The Star",
       "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbEVpSldCUTU3NEtaSkxaU2pVVmNHMno5bldXc2FTX3I1RS1wbFlBZjNwbGJSWWlkUlZlOXpfVnJENGhLSXY3WXR2RUFIREl5Nm5BNldvNXhad2hiTTZBa28wOFJXQkg3TTlBNnE1LVVuZGladFRVY1FaYWJQTXNkYkYzaWlxMTBlMURZUHc5dVUwMC14eXNycFVfdFlCdw?oc=5",
       "readTime": "2 min read",
-      "id": 111
+      "id": 135
     },
     {
       "date": "2026-11-28",
@@ -1829,7 +2213,7 @@
       "sourceName": "The Malaysian Reserve",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOLTNKWWxhVTd4b20zS1Yxam91dFB3dTdCTnBZejY3dDNkenJwZVJvZ1FVYTZSekpuOHVhMXRzX0ZUcDE2SWhQdFdLbHFqSHlLWEd6alFjQUpObjllelJQVUdacmRiQjFPRFYzcHo2TUI5M0RkbmFoZHVPdXZYWWtudVNBZlFBNFNRUHotb2I1OXF6eHRzcHRzRXVuV3FvZjlYTXJwN0t5bVdhNEljS1ZjdmJ0QjlMUF96bDN4ajFUWGpDRzJFQnNQM1h3?oc=5",
       "readTime": "2 min read",
-      "id": 112
+      "id": 136
     },
     {
       "date": "2026-11-28",
@@ -1845,7 +2229,7 @@
       "sourceName": "Global Advisory Experts",
       "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNb0hNeUxpMTZiSVhCN1V2dEVDQ0RuN0daWlo5MDFCZ0Q3MUFHOXA1QURueTZNSndaY2p1RElSYjA4YjVKR19TcmlYUjg1TGs1MldNOUlHVXBvODdvQTlGREFZOEc2MDI2MUx2ejJ4ZEh1V2RpVXNITnhoXzVKOHZMaWNJUXNkaDVjaUFkTA?oc=5",
       "readTime": "2 min read",
-      "id": 113
+      "id": 137
     },
     {
       "date": "2026-11-28",
@@ -1861,7 +2245,7 @@
       "sourceName": "CILISOS",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNU0NCWjRyek16Ny1ZVFNMcWFjS2V4WWN1YnNXYXFjcEhUM1VlYlBSdmthZHl2QUNtZ2lBWl8yNGV4bzMtaWFMa29sNE1WbVktTHVkbS1scFFqdnVEdzV2OURXZ2JoVzV3MnBYZGhaVUM5OGZZaDIxelZiLUtKS2c4TEYyTWxHczZjbnlJUVZIRzFSVXkzNXMwRWlEbnFuRFppR1JMWXpHWkREYjc4SkZ1ZWhFcXFvX1Fsd2fSAboBQVVfeXFMTVNDQlo0cnpNejctWVRTTHFhY0tleFljdWJzV2FxY3BIVDNVZWJQUnZrYWR5dkFDbWdpQVpfMjRleG8zLWlhTGtvbDRNVm1ZLUx1ZG0tbHBRanZ1RHc1djlEV2diaFc1dzJwWGRoWlVDOThmWWgyMXpWYi1LSktnOExGMk1sR3M2Y255SVFWSEcxUlV5MzVzMEVpRG5xbkRaaUdSTFl6R1pERGI3OEpGdWVoRXFxb19RbHdn?oc=5",
       "readTime": "2 min read",
-      "id": 114
+      "id": 138
     },
     {
       "date": "2026-11-28",
@@ -1877,7 +2261,7 @@
       "sourceName": "NST Online",
       "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMUYzLTMybzRqNUVWUmR5T0hzdlJkRzNGNHlVT1dCMGttZHRndkFqcmF0cjV2Q25QVXlFREtLdjlSRWpnNjE0Tm1SVDdEYnB1ZjdxQUFTekFiYUZVSXZ6VjEybHl6akREYldTcHNRWU5Ndk5mVF9QdDNkV3JxSGt6RS1oZThZUmVqVjBodEdQVUVhQ204R3Zac0RIYjF0Mi03NXR6dkQ4TWZNVnhtVVF0UWNB?oc=5",
       "readTime": "2 min read",
-      "id": 115
+      "id": 139
     },
     {
       "date": "2026-11-27",
@@ -1893,7 +2277,7 @@
       "sourceName": "Malay Mail",
       "sourceUrl": "https://www.malaymail.com/news/malaysia/2026/11/27/search-on-for-man-swept-away-by-raging-cheras-river-after-desperate-plea-for-help/245001",
       "readTime": "2 min read",
-      "id": 116
+      "id": 140
     },
     {
       "date": "2026-11-27",
@@ -1909,7 +2293,7 @@
       "sourceName": "Malay Mail",
       "sourceUrl": "https://www.malaymail.com/news/malaysia/2026/11/27/no-threat-to-googles-malaysian-investments-amid-rm600m-lawsuits-says-anwar/244998",
       "readTime": "2 min read",
-      "id": 117
+      "id": 141
     },
     {
       "date": "2026-11-27",
@@ -1925,7 +2309,7 @@
       "sourceName": "Malay Mail",
       "sourceUrl": "https://www.malaymail.com/news/malaysia/2026/11/27/take-ai-to-the-kampung-and-smes-ex-central-banker-andrew-sheng-tells-malaysia/244995",
       "readTime": "2 min read",
-      "id": 118
+      "id": 142
     },
     {
       "date": "2026-11-27",
@@ -1941,7 +2325,7 @@
       "sourceName": "Malay Mail",
       "sourceUrl": "https://www.malaymail.com/news/malaysia/2026/11/27/farewell-to-malaysias-former-top-prosecutor-abdul-gani-patail-buried-in-putrajaya-as-300-pay-last-respects/244993",
       "readTime": "2 min read",
-      "id": 119
+      "id": 143
     },
     {
       "date": "2026-11-27",
@@ -1957,7 +2341,7 @@
       "sourceName": "Malay Mail",
       "sourceUrl": "https://www.malaymail.com/news/malaysia/2026/11/27/anwar-remembers-gani-patails-determination-in-seeking-justice-during-the-biggest-corruption-scandal-as-nation-mourns/244990",
       "readTime": "2 min read",
-      "id": 120
+      "id": 144
     },
     {
       "date": "2026-11-27",
@@ -1973,7 +2357,7 @@
       "sourceName": "Malay Mail",
       "sourceUrl": "https://www.malaymail.com/news/malaysia/2026/11/27/my-writing-my-facebook-account-tony-pua-confirms-after-45-minutes-with-police-over-najib-pardon-documents/244987",
       "readTime": "2 min read",
-      "id": 121
+      "id": 145
     },
     {
       "date": "2026-11-27",
@@ -1989,7 +2373,7 @@
       "sourceName": "Malay Mail",
       "sourceUrl": "https://www.malaymail.com/news/money/2026/11/27/maritime-expert-urges-mpob-to-clarify-rules-on-mixing-palm-oil-from-different-countries-in-one-tank/244935",
       "readTime": "2 min read",
-      "id": 122
+      "id": 146
     },
     {
       "date": "2026-11-27",
@@ -2005,7 +2389,7 @@
       "sourceName": "Malay Mail",
       "sourceUrl": "https://www.malaymail.com/news/money/2026/11/27/ringgit-opens-flat-against-us-dollar-as-geopolitical-economic-jitters-keep-investors-cautious/244927",
       "readTime": "2 min read",
-      "id": 123
+      "id": 147
     },
     {
       "date": "2026-11-27",
@@ -2021,7 +2405,7 @@
       "sourceName": "Malay Mail",
       "sourceUrl": "https://www.malaymail.com/news/money/2026/11/26/trumps-fresh-tariff-threat-puts-asian-nations-under-pressure-to-seal-us-trade-deals/244914",
       "readTime": "2 min read",
-      "id": 124
+      "id": 148
     },
     {
       "date": "2026-11-27",
@@ -2037,7 +2421,7 @@
       "sourceName": "Malay Mail",
       "sourceUrl": "https://www.malaymail.com/news/money/2026/11/26/bursa-malaysia-climbs-as-upbeat-regional-sentiment-lifts-heavyweight-stocks/244912",
       "readTime": "2 min read",
-      "id": 125
+      "id": 149
     },
     {
       "date": "2026-11-27",
@@ -2053,7 +2437,7 @@
       "sourceName": "Malay Mail",
       "sourceUrl": "https://www.malaymail.com/news/money/2026/11/26/uneasy-truce-shattered-china-threatens-retaliation-over-trumps-aggressive-new-tariffs/244887",
       "readTime": "2 min read",
-      "id": 126
+      "id": 150
     },
     {
       "date": "2026-11-27",
@@ -2069,7 +2453,7 @@
       "sourceName": "Free Malaysia Today",
       "sourceUrl": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/11/27/polis-rakam-keterangan-pua-berkait-minit-mesyuarat-lembaga-pengampunan",
       "readTime": "2 min read",
-      "id": 127
+      "id": 151
     },
     {
       "date": "2026-11-27",
@@ -2085,7 +2469,7 @@
       "sourceName": "Free Malaysia Today",
       "sourceUrl": "https://www.freemalaysiatoday.com/category/world/2026/11/27/swiss-vote-on-easing-arms-export-rules-ignites-fears-for-neutrality",
       "readTime": "2 min read",
-      "id": 128
+      "id": 152
     },
     {
       "date": "2026-11-27",
@@ -2101,7 +2485,7 @@
       "sourceName": "Free Malaysia Today",
       "sourceUrl": "https://www.freemalaysiatoday.com/category/world/2026/11/27/mushroom-killer-appeals-case-to-australia-s-top-court",
       "readTime": "2 min read",
-      "id": 129
+      "id": 153
     },
     {
       "date": "2026-11-27",
@@ -2117,7 +2501,7 @@
       "sourceName": "Free Malaysia Today",
       "sourceUrl": "https://www.freemalaysiatoday.com/category/nation/2026/11/27/6-new-exco-members-to-hold-at-least-2-portfolios-each-says-mb",
       "readTime": "2 min read",
-      "id": 130
+      "id": 154
     },
     {
       "date": "2026-11-27",
@@ -2133,7 +2517,7 @@
       "sourceName": "Free Malaysia Today",
       "sourceUrl": "https://www.freemalaysiatoday.com/category/nation/2026/11/27/pua-gives-statement-to-cops-over-fb-post-on-najib-pardon-minutes",
       "readTime": "2 min read",
-      "id": 131
+      "id": 155
     },
     {
       "date": "2026-11-27",
@@ -2149,7 +2533,7 @@
       "sourceName": "Free Malaysia Today",
       "sourceUrl": "https://www.freemalaysiatoday.com/category/world/2026/11/27/ethiopian-tigrayans-fear-authorities-in-contested-northern-region",
       "readTime": "2 min read",
-      "id": 132
+      "id": 156
     },
     {
       "date": "2026-11-27",
@@ -2165,7 +2549,7 @@
       "sourceName": "New Mandala",
       "sourceUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZlB2X2VpVjlpRnBSLUlYSVJtYjFGTnBjZmFhcjRkMzBXVENYRWIwWE5NME9sWVloNU9WdGp2SEFiNWxUZHIxMVlLRVZKLWIzMjdYc2ZTM1BHNVlFY3MxNWNoR0dyTE00X0NMclRqMEJJVGRBUk80UGgteS1XRUNTbzlNTGFNZw?oc=5",
       "readTime": "2 min read",
-      "id": 133
+      "id": 157
     },
     {
       "date": "2026-11-27",
@@ -2181,7 +2565,7 @@
       "sourceName": "The Edge Malaysia",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBOZ0s0S0hNRjcxWnUzcjRvclpxcnV5ZW03NUNidWpkOEtzVVF4Xy1rOXh5bFNzZlNGa0tOb21SSm9ZRlRPZU9DcFJmZnhsM3dI?oc=5",
       "readTime": "2 min read",
-      "id": 134
+      "id": 158
     },
     {
       "date": "2026-11-27",
@@ -2197,7 +2581,7 @@
       "sourceName": "Bloomberg.com",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMG9MRXdXRWpMTHlsSmhGd2d0bUNvS3prUDMxTERCUjRrY2xKOEgyc1hYRmdRNXZVbVlRZXlYY3pFUno3OEx1bTh6cWMtU2xNYmFUUTJTcjl0RkxFdTlQRXJleGk0cjREYW1RMHhtVndGSmZHVWdTeXhmeUM1bXVDWmNwZXpaelhGanhCZVp3bEZiOFlXZ1dhMVczS3dkSjJDbTl1TU9rZklMOFNEeURMYnloTQ?oc=5",
       "readTime": "2 min read",
-      "id": 135
+      "id": 159
     },
     {
       "date": "2026-11-27",
@@ -2213,7 +2597,7 @@
       "sourceName": "The Star",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPS0VwOEhNUDFTN3FTRHAyVmZqcHlUM0twb01pNjdlS2ZyaDFiTXhzajlvSlFESTdXbHNuclVLVmlCRWhlZktJekViX3VuWUptMXBQQUtRMzdYQUVBS0phS1pVekR5aVhvX3k3VjAzZ2JsOGJJN0FENlVmX01kQ3JvRU9JS1p4eTB1NUpqM0Nnai01alNHTjJ3QnFPMGd2Snh1Y3Voa3h6WkhHMmZIQUxTTldZTzRUcVltREltQk9PSzc?oc=5",
       "readTime": "2 min read",
-      "id": 136
+      "id": 160
     },
     {
       "date": "2026-11-27",
@@ -2229,7 +2613,7 @@
       "sourceName": "NST Online",
       "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRlZIOFNaMEE2WFVKdXprOEFpTDRNMkxKRzdEZC1WMEU3TFBDZjBPdlVGRTVST2xxdFN3eC1ObjVkOV9pa3RaWmo4NnE4SDVGTDZaOUJRZHdaT3Y4U09hdGxtZGxTS21WLUlZY2xxNkR1Xzl5Rnd3SlFHMHBPTkFXOXRLc0lMbWwxSEZEUldZYW04U2RoOXlWMWc3ZXliZTU5OUF1M1NsbEszWm95Nm1mUEhUVzQyandwSllZVdIBwgFBVV95cUxQUkZFanJuRjdRYXNqQU11bGZQVFo4aUMyek1OWW93NkNCVWxtVWxsR0pNR2swLW1DQmJFVlh2cUZ6OHl4UzNSNnZhYTJUZlBPODB2ZXdQdnFIOWRXLUN4b0VhUTZWMXhnRG5xMUhzX1U4c09wTW04TDQ1S1czRXg2a0ZvWVhWdl9sd29iWkphXzk2NEpteTM0b2gyYUpNV3N2dmZWOVBLWWNZTHFpRzVKaWNLNVFCMEEwRXR1b2lUOElFUQ?oc=5",
       "readTime": "2 min read",
-      "id": 137
+      "id": 161
     },
     {
       "date": "2026-11-27",
@@ -2245,7 +2629,7 @@
       "sourceName": "Paul Tan's Automotive News",
       "sourceUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5UZVlSdE5seG1CRlU4N1FOYkFJN0hZLXdMM1p5amVZU2ZxV3hST2x4dUZrdVd3TmxaMlhKWk5NQmJfQm15RlBxZk0xVXRLTkhIR3NCeExpY0d4cGU2OHhyak51Qm5wQldjUE1ENFhKakVGTVBXWmc?oc=5",
       "readTime": "2 min read",
-      "id": 138
+      "id": 162
     },
     {
       "date": "2026-11-27",
@@ -2261,7 +2645,7 @@
       "sourceName": "Fintech News Malaysia",
       "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTW5SbFFYWUlVWHJyVmgwX0N6bXc1VEhDOXVRQkh3Q3lNSlc1R1dGWmdldUZtZnR0dHJFM2hwVlJKMTNQMWFUZXA1TGJId3dUeWRrbXBONTk4cDZ1VTY1UThPU3ZyTDY0ZHhOYmRrTnhFcE9fR2plckpEUnRfenJZLU1DN1NZSnFrSGFsRzVOWC1sWHVObGpjbXd2VFlEUmt0S0tXbw?oc=5",
       "readTime": "2 min read",
-      "id": 139
+      "id": 163
     },
     {
       "date": "2026-11-26",
@@ -2277,7 +2661,7 @@
       "sourceName": "Malay Mail",
       "sourceUrl": "https://www.malaymail.com/news/malaysia/2026/11/26/johor-sets-aside-rm2073m-to-reduce-flood-risks-in-2027/244885",
       "readTime": "2 min read",
-      "id": 140
+      "id": 164
     },
     {
       "date": "2026-11-26",
@@ -2293,7 +2677,7 @@
       "sourceName": "Malay Mail",
       "sourceUrl": "https://www.malaymail.com/news/malaysia/2026/11/26/all-eyes-on-istana-hinggap-as-zahid-tok-mat-meet-negeri-sembilan-ruler/244882",
       "readTime": "2 min read",
-      "id": 141
+      "id": 165
     },
     {
       "date": "2026-11-26",
@@ -2309,7 +2693,7 @@
       "sourceName": "Malay Mail",
       "sourceUrl": "https://www.malaymail.com/news/malaysia/2026/11/26/home-minister-says-police-must-apply-law-equally-to-both-sides-of-political-divide/244881",
       "readTime": "2 min read",
-      "id": 142
+      "id": 166
     },
     {
       "date": "2026-11-26",
@@ -2325,7 +2709,7 @@
       "sourceName": "Malay Mail",
       "sourceUrl": "https://www.malaymail.com/news/malaysia/2026/11/26/johor-launches-myjt-transport-app-to-help-commuters-track-buses-plan-journeys/244879",
       "readTime": "2 min read",
-      "id": 143
+      "id": 167
     },
     {
       "date": "2026-11-26",
@@ -2341,7 +2725,7 @@
       "sourceName": "Malay Mail",
       "sourceUrl": "https://www.malaymail.com/news/malaysia/2026/11/26/terengganus-ecrl-races-towards-dec-12-launch-as-project-hits-995pc-completion/244878",
       "readTime": "2 min read",
-      "id": 144
+      "id": 168
     },
     {
       "date": "2026-11-26",
@@ -2357,7 +2741,7 @@
       "sourceName": "Malay Mail",
       "sourceUrl": "https://www.malaymail.com/news/malaysia/2026/11/26/muhyiddin-chose-to-close-his-eyes-over-rm253m-in-bersatu-accounts-prosecution-says/244876",
       "readTime": "2 min read",
-      "id": 145
+      "id": 169
     },
     {
       "date": "2026-11-26",
@@ -2373,7 +2757,7 @@
       "sourceName": "Malay Mail",
       "sourceUrl": "https://www.malaymail.com/news/money/2026/11/26/allianz-malaysia-taps-high-net-worth-segment-with-new-labuan-offshore-wealth-arm/244875",
       "readTime": "2 min read",
-      "id": 146
+      "id": 170
     },
     {
       "date": "2026-11-26",
@@ -2389,7 +2773,7 @@
       "sourceName": "Malay Mail",
       "sourceUrl": "https://www.malaymail.com/news/money/2026/11/26/ft-nvidia-stops-ai-shipments-to-malaysia-singapore-thailand-indonesia-as-us-tightens-china-curbs/244856",
       "readTime": "2 min read",
-      "id": 147
+      "id": 171
     },
     {
       "date": "2026-11-26",
@@ -2405,7 +2789,7 @@
       "sourceName": "Malay Mail",
       "sourceUrl": "https://www.malaymail.com/news/money/2026/11/26/south-korea-raises-rates-to-two-year-high-as-ai-chip-exports-hit-record-us1-trillion/244854",
       "readTime": "2 min read",
-      "id": 148
+      "id": 172
     },
     {
       "date": "2026-11-26",
@@ -2421,7 +2805,7 @@
       "sourceName": "Malay Mail",
       "sourceUrl": "https://www.malaymail.com/news/money/2026/11/26/friends-foes-and-everyone-in-between-trump-pushes-sweeping-tariffs-on-eu-china-malaysia-and-more/244831",
       "readTime": "2 min read",
-      "id": 149
+      "id": 173
     },
     {
       "date": "2026-11-26",
@@ -2437,7 +2821,7 @@
       "sourceName": "Malay Mail",
       "sourceUrl": "https://www.malaymail.com/news/money/2026/11/26/ringgit-firms-up-against-dollar-softens-against-euro-and-pound/244815",
       "readTime": "2 min read",
-      "id": 150
+      "id": 174
     },
     {
       "date": "2026-11-26",
@@ -2453,7 +2837,7 @@
       "sourceName": "Free Malaysia Today",
       "sourceUrl": "https://www.freemalaysiatoday.com/category/nation/2026/11/26/was-agong-told-before-najib-pardon-minutes-were-declassified-pn-asks",
       "readTime": "2 min read",
-      "id": 151
+      "id": 175
     },
     {
       "date": "2026-11-26",
@@ -2469,7 +2853,7 @@
       "sourceName": "Free Malaysia Today",
       "sourceUrl": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/11/26/pemimpin-bn-diketuai-zahid-menghadap-tuanku-muhriz",
       "readTime": "2 min read",
-      "id": 152
+      "id": 176
     },
     {
       "date": "2026-11-26",
@@ -2485,7 +2869,7 @@
       "sourceName": "Free Malaysia Today",
       "sourceUrl": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/11/26/pbm-tanding-3-kerusi-pada-prn-sarawak",
       "readTime": "2 min read",
-      "id": 153
+      "id": 177
     },
     {
       "date": "2026-11-26",
@@ -2501,7 +2885,7 @@
       "sourceName": "Free Malaysia Today",
       "sourceUrl": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/11/26/kadar-pengulanan-jenayah-boleh-bawah-10-jika-ikut-ukuran-singapura-kata-saifuddin",
       "readTime": "2 min read",
-      "id": 154
+      "id": 178
     },
     {
       "date": "2026-11-26",
@@ -2517,7 +2901,7 @@
       "sourceName": "Free Malaysia Today",
       "sourceUrl": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/11/26/bekas-jurulatih-taekwondo-mengaku-tak-salah-amang-seksual-budak",
       "readTime": "2 min read",
-      "id": 155
+      "id": 179
     },
     {
       "date": "2026-11-26",
@@ -2533,7 +2917,7 @@
       "sourceName": "Free Malaysia Today",
       "sourceUrl": "https://www.freemalaysiatoday.com/category/nation/2026/11/26/pbm-to-contest-3-seats-in-sarawak-polls",
       "readTime": "2 min read",
-      "id": 156
+      "id": 180
     },
     {
       "date": "2026-11-26",
@@ -2549,7 +2933,7 @@
       "sourceName": "The Edge Malaysia",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1QVmk5OHB4dlZfbDFIZnIybjNKM05oakZndy13MkZlNlFGaFR4d28zckpDZnU2RmV4YzdudV9zbkFkbl9IZG9JTFJydXdsOE1I?oc=5",
       "readTime": "2 min read",
-      "id": 157
+      "id": 181
     },
     {
       "date": "2026-11-26",
@@ -2565,7 +2949,7 @@
       "sourceName": "IRENA – International Renewable Energy Agency",
       "sourceUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOM3g2TDZBVGJmWVJQenFrQ3NzM0Fjc2RILVoxLS0wQnB6NVJPYkdFMjE5NUJQUVViLVd6UUVqSjh3U3g2S2JGUEZzeWpwMDA2OVhaMjc3c1lUdHpiUlJ2Zm01OXRxZHpET1ZBWGhRMmdIN0RjeF9rOW9QclRrYkhRaE55MFF1aFhmVVpBQTF5Q2pYRnlhQzItTFhTT3RqRXZQQUtVS2VfeW5mYjl6elN0OU44YnpqbGpZTkZ0VmhQQmVaZUtleUhUS002LXV5NDNU?oc=5",
       "readTime": "2 min read",
-      "id": 158
+      "id": 182
     },
     {
       "date": "2026-11-26",
@@ -2581,7 +2965,7 @@
       "sourceName": "Paul Tan's Automotive News",
       "sourceUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQOGpFcVJsZk9qOVlHajlXRUh6N0NrTG5qSDNQR0NzaEVCYU1DX3BKU3d0czZSbjZac2FmLTlEQVRKdm81LWJLOU1QR184WXEyZWV1cEpvZ1FDUDFWaVlLNnNkR2k4cUxOVGdhN21uc1B1YXhsYmtsd0RKdU01cEpNaWw2Y3lvdW9EbkNFWWMwaEF2SG1BdlVRcmUyc2w2LUJxMHRvdnhqLVc0b0ltY0pCaTdmUFBHaDNZN2NWQUVxUUV6dzFsdXRuSHl6bUNIZTVR?oc=5",
       "readTime": "2 min read",
-      "id": 159
+      "id": 183
     },
     {
       "date": "2026-11-26",
@@ -2597,7 +2981,7 @@
       "sourceName": "The Malaysian Reserve",
       "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWFlDUWlnZXZvMWxjOXR5TGp5bEF0RlhyS0k4S3JyRlNQekkwU3E1WDdPUHA4a2FUMEtxUTFyQU44cjEyX1hGbVBoOEswdGNVeU9Cc3Q4OGNuZDQxTWJtcHYweEd1cDdBVFBVQ3Aza25TTHRlc0FmRzI3eWNiMW9OQWtiTmpISzVUbjZyTG85Q3FicDAzZXZhWFJVbFc0SGI2cVhNMkY3RTlVa1Bqam5v?oc=5",
       "readTime": "2 min read",
-      "id": 160
+      "id": 184
     },
     {
       "date": "2026-11-26",
@@ -2613,7 +2997,7 @@
       "sourceName": "The Star",
       "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxPLWdsRUtXV0g2TTd3MXozWGgwbWx2blhUNHAwSndJbWhyN2RHcndEVmhMR000czIwU3hiY0FIWHlfTlJZTTRFSl9vVUdTWFpDaGxTTGpvcGdUSDMzSW83aEZSUy1mRmYzSnBxc25PVFdUcTZnLVhCWXo4c0NCVm93WnhTY3lKdnE2Q1RmV0ZxM29lbkdOQXFLNXBOXzdjdw?oc=5",
       "readTime": "2 min read",
-      "id": 161
+      "id": 185
     },
     {
       "date": "2026-11-26",
@@ -2629,7 +3013,7 @@
       "sourceName": "BusinessToday Malaysia",
       "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUlFPM0UwM1liT2tkSlBkRzZpdlYycUhsaGo5MkQtbjEwaWxYN2o2ejZnS2p0NHEwSHBRaFJxMXREd0swMG9sMkdvbWpqWHYxdE1ES0xHUk1Mc2VOTmdEU1NfRFExbi16SU1hdDNzRDJtY0NrTTlLandSOEo5RXFXN09xdTlyTF9LTTBWaldCemNhMnRLX2c?oc=5",
       "readTime": "2 min read",
-      "id": 162
+      "id": 186
     },
     {
       "date": "2026-11-26",
@@ -2645,7 +3029,7 @@
       "sourceName": "GamerBraves",
       "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRFdmb05qamlUc2s1SnhuRnVkMklCdkE0NzlqZ3ZLZUxvUXFWT3FXbWlvNlRDMVBnaG5laVhtQldTVGQ2MW5ZSlM0Ukc1bEExMVN0WGFUYVI4cFJDZTM5SUhhdTIzRFItelJ5bkpCVzhtZVk1Z3pMWVFEZW9yNEVyS1g1azZ1ZzdleVdRQlZjTEhCRnhORlZMYWJWZVp6QQ?oc=5",
       "readTime": "2 min read",
-      "id": 163
+      "id": 187
     },
     {
       "date": "2026-11-25",
@@ -2661,7 +3045,7 @@
       "sourceName": "Malay Mail",
       "sourceUrl": "https://www.malaymail.com/news/malaysia/2026/11/25/bukit-aman-warns-drug-syndicates-may-target-other-airports-amid-tighter-klia-security/244727",
       "readTime": "2 min read",
-      "id": 164
+      "id": 188
     },
     {
       "date": "2026-11-25",
@@ -2677,7 +3061,7 @@
       "sourceName": "Malay Mail",
       "sourceUrl": "https://www.malaymail.com/news/malaysia/2026/11/25/govt-considers-naming-kl-street-after-a-samad-said-setting-up-gallery-to-honour-his-legacy/244726",
       "readTime": "2 min read",
-      "id": 165
+      "id": 189
     },
     {
       "date": "2026-11-25",
@@ -2693,7 +3077,7 @@
       "sourceName": "Malay Mail",
       "sourceUrl": "https://www.malaymail.com/news/malaysia/2026/11/25/malaysia-benefits-immensely-as-a-trading-nation-by-engaging-with-world-leaders-says-anwar/244725",
       "readTime": "2 min read",
-      "id": 166
+      "id": 190
     },
     {
       "date": "2026-11-25",
@@ -2709,7 +3093,7 @@
       "sourceName": "Malay Mail",
       "sourceUrl": "https://www.malaymail.com/news/malaysia/2026/11/25/court-grants-gag-order-in-border-agency-chief-shuhailys-case-media-allowed-to-report-proceedings/244722",
       "readTime": "2 min read",
-      "id": 167
+      "id": 191
     },
     {
       "date": "2026-11-25",
@@ -2725,7 +3109,7 @@
       "sourceName": "Malay Mail",
       "sourceUrl": "https://www.malaymail.com/news/malaysia/2026/11/25/malaysians-lost-rm733b-to-online-scams-since-2023-dewan-rakyat-told/244720",
       "readTime": "2 min read",
-      "id": 168
+      "id": 192
     },
     {
       "date": "2026-11-25",
@@ -2741,7 +3125,7 @@
       "sourceName": "Malay Mail",
       "sourceUrl": "https://www.malaymail.com/news/malaysia/2026/11/25/malaysia-must-prepare-for-quantum-computing-and-rogue-ai-threats-fahmi-says/244715",
       "readTime": "2 min read",
-      "id": 169
+      "id": 193
     },
     {
       "date": "2026-11-25",
@@ -2757,7 +3141,7 @@
       "sourceName": "Malay Mail",
       "sourceUrl": "https://www.malaymail.com/news/money/2026/11/25/alliance-bank-2q-net-profit-higher-at-rm20846m/244718",
       "readTime": "2 min read",
-      "id": 170
+      "id": 194
     },
     {
       "date": "2026-11-25",
@@ -2773,7 +3157,7 @@
       "sourceName": "Malay Mail",
       "sourceUrl": "https://www.malaymail.com/news/money/2026/11/25/cimb-group-posts-lower-3q-net-profit-of-rm187b-declares-rm596m-special-dividend/244717",
       "readTime": "2 min read",
-      "id": 171
+      "id": 195
     },
     {
       "date": "2026-11-25",
@@ -2789,7 +3173,7 @@
       "sourceName": "Malay Mail",
       "sourceUrl": "https://www.malaymail.com/news/money/2026/11/25/malaysia-airlines-eyes-six-more-boeing-dreamliners-on-top-of-10-aircraft-order-mag-president-says/244697",
       "readTime": "2 min read",
-      "id": 172
+      "id": 196
     },
     {
       "date": "2026-11-25",
@@ -2805,7 +3189,7 @@
       "sourceName": "Malay Mail",
       "sourceUrl": "https://www.malaymail.com/news/money/2026/11/25/malaysia-aviation-group-puts-us93b-book-value-on-planned-fleet-of-16-dreamliners/244695",
       "readTime": "2 min read",
-      "id": 173
+      "id": 197
     },
     {
       "date": "2026-11-25",
@@ -2821,7 +3205,7 @@
       "sourceName": "Malay Mail",
       "sourceUrl": "https://www.malaymail.com/news/money/2026/11/25/bangladesh-garment-workers-secure-36pc-pay-rise-but-fall-short-of-wage-demands/244684",
       "readTime": "2 min read",
-      "id": 174
+      "id": 198
     },
     {
       "date": "2026-11-25",
@@ -2837,7 +3221,7 @@
       "sourceName": "Free Malaysia Today",
       "sourceUrl": "https://www.freemalaysiatoday.com/category/business/2026/11/25/china-eyes-mergers-restructuring-to-help-struggling-airlines-says-scmp",
       "readTime": "2 min read",
-      "id": 175
+      "id": 199
     },
     {
       "date": "2026-11-25",
@@ -2853,7 +3237,7 @@
       "sourceName": "Free Malaysia Today",
       "sourceUrl": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/11/25/juruterbang-tudm-disyaki-jadi-pengangkut-dadah-dari-lembang-klang-ke-sabah",
       "readTime": "2 min read",
-      "id": 176
+      "id": 200
     },
     {
       "date": "2026-11-25",
@@ -2869,7 +3253,7 @@
       "sourceName": "Free Malaysia Today",
       "sourceUrl": "https://www.freemalaysiatoday.com/category/world/2026/11/25/china-cambodia-stage-largest-ever-joint-military-drills",
       "readTime": "2 min read",
-      "id": 177
+      "id": 201
     },
     {
       "date": "2026-11-25",
@@ -2885,7 +3269,7 @@
       "sourceName": "Free Malaysia Today",
       "sourceUrl": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/11/25/cikgu-ilmu-aplikasi-ai-percuma-bantu-ibu-bapa-bimbing-anak",
       "readTime": "2 min read",
-      "id": 178
+      "id": 202
     },
     {
       "date": "2026-11-25",
@@ -2901,7 +3285,7 @@
       "sourceName": "Free Malaysia Today",
       "sourceUrl": "https://www.freemalaysiatoday.com/category/nation/2026/11/25/ytl-s-cikgu-ilmu-helps-parents-break-down-schoolwork-says-executive",
       "readTime": "2 min read",
-      "id": 179
+      "id": 203
     },
     {
       "date": "2026-11-25",
@@ -2917,7 +3301,7 @@
       "sourceName": "Free Malaysia Today",
       "sourceUrl": "https://www.freemalaysiatoday.com/category/nation/2026/11/25/govt-to-maintain-dual-5g-network-policy-says-fahmi",
       "readTime": "2 min read",
-      "id": 180
+      "id": 204
     },
     {
       "date": "2026-11-25",
@@ -2933,7 +3317,7 @@
       "sourceName": "The Edge Malaysia",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB2dVVZZnh0Tmh3cU1UYnVFNnllN0s5Z1M3cm0tUmVCcU5scHRpNnc1cnVpdVlRMWNoQVFjZENOc3VMRU9BMURQVVY1Vk9COEhr?oc=5",
       "readTime": "2 min read",
-      "id": 181
+      "id": 205
     },
     {
       "date": "2026-11-25",
@@ -2949,7 +3333,7 @@
       "sourceName": "NST Online",
       "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUjlzaWZJeWJnS3p6Vk9DXzlQT1NHR1ppMTJ4Yk5JVGc2NjBrNHNSNkV2aGM1RGxxZ19rbDhQQmRUWEF1SzJQV1V2Zk5FOERvRHFBVGFlLVJYbUt0dHJDQlBnT1RMemVwQ0hCMlA2SGQ3akZaZEhhbkYxWEtaLWQ4VVp0aTR3TTd3TWkyUDU0OU81TTFuSTJTSDlfeW9oWm10ZlhxVlBFVUR5QVhOU3FwdVVYRExzal9Jaks1ddIBwgFBVV95cUxPcmRBNzgyMFdIQjRSVHd3c2wyeEFoQkVQaGUyV0dBQ1hpSzRfaDFnQ252dzNJZFRQZHh1RkZib3hfT2xIMkk0VnNNZmRiaTRMNVFUMk1yNTVZODFtMi1JNmJyV3pVWGNpRGFvUDR3ZWpKcWxGSFRpY1prNmZkNnhwQ3lDVHNYS0tZOURqLUl0Y0Vjd21jSDFISjI3VmpjSEtmVUhnTzBvSEl2cE5iTVN6QTVORnZUSS1wTmlrdVh6cEZFUQ?oc=5",
       "readTime": "2 min read",
-      "id": 182
+      "id": 206
     },
     {
       "date": "2026-11-25",
@@ -2965,7 +3349,7 @@
       "sourceName": "The Star",
       "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOV21HV3pfUlkzbjR3NENjRWpsT1RYZE82OG1UUVFBRzl6TXc5WWtrNG1EQVgxNTNkYktxTzlBSU9La3dUelF4aUVmTGhLRGFjdFpNN3JSWkFIV0V6Nlh2TXhuMmxRVHpubFZPa1Y5MVpCWkwtOTRsdVBsWG9aWkVwTUtIaUd0QjBNRUN3bA?oc=5",
       "readTime": "2 min read",
-      "id": 183
+      "id": 207
     },
     {
       "date": "2026-11-25",
@@ -2981,7 +3365,7 @@
       "sourceName": "ASEAN United FC",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPd3NRZXlmZnBxdWRUaXlLdGtlZGpSS3RRZEp5dHRHODZWT1I4cEpSdEttWTdLNVcxMV9XenlERno5M3FiTl9NWVJDSXdYVTZFOUtsMW9JUmRpT3h3WHNmYXg0VmFfWUJVYXRHQS03d1Zvc0RPdUt4RWNYbzRMS0NiUndTbWpnU3VSc25SZE5NZEZtVDJUT3pHa0hxU3RxTGxtWjRqQ2RSWU0xQQ?oc=5",
       "readTime": "2 min read",
-      "id": 184
+      "id": 208
     },
     {
       "date": "2026-11-25",
@@ -2997,7 +3381,7 @@
       "sourceName": "Fintech News Malaysia",
       "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdVg4Um9yNGVTQjdFZm56c0xWOE9EZ3VJejZDNllLZE9iSE5CUUMxLXl5N25ENmsyak9LY1JacS1oWlZMVVB1T3hRbjVNM2M2aTBjZzlHYVhyV01mZ2hvX0I0Z2hDWDE0NTI3bVc5U3B1SnlSNmhDUWVJU2tXeFNDaFo4N3dvZjZTRDgzR29Hd2w2Zw?oc=5",
       "readTime": "2 min read",
-      "id": 185
+      "id": 209
     },
     {
       "date": "2026-11-25",
@@ -3013,7 +3397,7 @@
       "sourceName": "Submarine Networks",
       "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNOGU4Zi1vZk1yVEw5RHZKd2RVWjc1bjlqdlVtSW05YXFfaGZzV2pQaS1uYXlfeERhYXkzSFpBbEtOUk1uNHBnSm83VDVBWDVBS3FjZWN0NVVSSnR4R2IyNHpSd2ljMGFSQjJncGxyd19jaXZqWVZ2dEJuajEtbldmNE1jOVJlM1JNeHlKZ0M3TUhZTHBweEl4MUswYjZEQkVoZXlpTnJBU215UHlpVk5ISml3QlFyWENkcTV6Z21TTDg1enFBT2c?oc=5",
       "readTime": "2 min read",
-      "id": 186
+      "id": 210
     },
     {
       "date": "2026-11-25",
@@ -3029,7 +3413,7 @@
       "sourceName": "The Malaysian Reserve",
       "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTUNYcEVZdWtKcy0zLW9teU9YVTVxanpyR3FYY0lYbldJdXRJbDg3Um5jN1VhTnNsX055b2R1Q1ZyUlpzMXZfMk9YSktXTHVHdW1HWDhTd2tDWnVKbXlWSDRoSFJIRjJ3TGdVZGNrWl82U0FCMjNOS19pMUdqYnluSHFuczFfOTN4WEFWZ29WMloxYm1pSTdFaGR1ZHgwRksxSmpHbTdCMmgxZlQ3enRvdzRZSkIyX1B2OVBZYg?oc=5",
       "readTime": "2 min read",
-      "id": 187
+      "id": 211
     },
     {
       "date": "2026-11-24",
@@ -3045,7 +3429,7 @@
       "sourceName": "Malay Mail",
       "sourceUrl": "https://www.malaymail.com/news/malaysia/2026/11/24/no-more-white-round-pills-mysejahteras-second-life-as-malaysias-digital-health-hub/243784",
       "readTime": "2 min read",
-      "id": 188
+      "id": 212
     },
     {
       "date": "2026-11-24",
@@ -3061,7 +3445,7 @@
       "sourceName": "Malay Mail",
       "sourceUrl": "https://www.malaymail.com/news/malaysia/2026/11/24/otters-make-a-splash-in-kls-klang-river-bringing-hope-for-cleaner-waters-and-trouble-for-fish-pond-owners/244394",
       "readTime": "2 min read",
-      "id": 189
+      "id": 213
     },
     {
       "date": "2026-11-24",
@@ -3077,7 +3461,7 @@
       "sourceName": "Malay Mail",
       "sourceUrl": "https://www.malaymail.com/news/malaysia/2026/11/24/five-minutes-to-johor-businesses-hope-new-rts-link-with-singapore-brings-more-than-day-trippers/244388",
       "readTime": "2 min read",
-      "id": 190
+      "id": 214
     },
     {
       "date": "2026-11-24",
@@ -3093,7 +3477,7 @@
       "sourceName": "Malay Mail",
       "sourceUrl": "https://www.malaymail.com/news/malaysia/2026/11/23/teo-no-licensing-plan-for-online-gaming-firms-as-cmcf-studies-child-safety-risks/244478",
       "readTime": "2 min read",
-      "id": 191
+      "id": 215
     },
     {
       "date": "2026-11-24",
@@ -3109,7 +3493,7 @@
       "sourceName": "Malay Mail",
       "sourceUrl": "https://www.malaymail.com/news/malaysia/2026/11/23/even-bn-funded-klscah-hannah-yeoh-tells-parliament-amid-rm1000-land-premium-row/244477",
       "readTime": "2 min read",
-      "id": 192
+      "id": 216
     },
     {
       "date": "2026-11-24",
@@ -3125,7 +3509,7 @@
       "sourceName": "Malay Mail",
       "sourceUrl": "https://www.malaymail.com/news/malaysia/2026/11/23/replica-of-picasso-work-recovered-from-1mdb-to-feature-at-kl-art-fair-this-week/244475",
       "readTime": "2 min read",
-      "id": 193
+      "id": 217
     },
     {
       "date": "2026-11-24",
@@ -3141,7 +3525,7 @@
       "sourceName": "Malay Mail",
       "sourceUrl": "https://www.malaymail.com/news/money/2026/11/24/malaysia-must-move-beyond-raw-rare-earth-exports-under-france-deal-says-analyst/244392",
       "readTime": "2 min read",
-      "id": 194
+      "id": 218
     },
     {
       "date": "2026-11-24",
@@ -3157,7 +3541,7 @@
       "sourceName": "Malay Mail",
       "sourceUrl": "https://www.malaymail.com/news/money/2026/11/23/oriental-kopi-enters-fourth-overseas-market-with-cambodia-franchise-deal/244480",
       "readTime": "2 min read",
-      "id": 195
+      "id": 219
     },
     {
       "date": "2026-11-24",
@@ -3173,7 +3557,7 @@
       "sourceName": "Malay Mail",
       "sourceUrl": "https://www.malaymail.com/news/money/2026/11/23/worldwide-holdings-recognised-for-major-waste-to-energy-investment-at-selangor-investors-appreciation-awards/244473",
       "readTime": "2 min read",
-      "id": 196
+      "id": 220
     },
     {
       "date": "2026-11-24",
@@ -3189,7 +3573,7 @@
       "sourceName": "Malay Mail",
       "sourceUrl": "https://www.malaymail.com/news/money/2026/11/23/ringgit-ends-lower-against-us-dollar-amid-hawkish-fed-expectations/244464",
       "readTime": "2 min read",
-      "id": 197
+      "id": 221
     },
     {
       "date": "2026-11-24",
@@ -3205,7 +3589,7 @@
       "sourceName": "Malay Mail",
       "sourceUrl": "https://www.malaymail.com/news/money/2026/11/23/tech-stocks-rebound-but-utilities-drag-bursa-malaysia-into-negative-territory/244460",
       "readTime": "2 min read",
-      "id": 198
+      "id": 222
     },
     {
       "date": "2026-11-24",
@@ -3221,7 +3605,7 @@
       "sourceName": "Free Malaysia Today",
       "sourceUrl": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/11/24/ambil-keterangan-6-individu-polis-terus-siasatan-gangguan-seksual-pelakon-wanita",
       "readTime": "2 min read",
-      "id": 199
+      "id": 223
     },
     {
       "date": "2026-11-24",
@@ -3237,7 +3621,7 @@
       "sourceName": "Free Malaysia Today",
       "sourceUrl": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/11/24/kpm-rancang-perkenal-kelas-khusus-untuk-murid-autistik",
       "readTime": "2 min read",
-      "id": 200
+      "id": 224
     },
     {
       "date": "2026-11-24",
@@ -3253,7 +3637,7 @@
       "sourceName": "Free Malaysia Today",
       "sourceUrl": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/11/24/dap-perak-komited-sokong-negeri-sehingga-tamat-penggal",
       "readTime": "2 min read",
-      "id": 201
+      "id": 225
     },
     {
       "date": "2026-11-24",
@@ -3269,7 +3653,7 @@
       "sourceName": "Free Malaysia Today",
       "sourceUrl": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/11/24/lelaki-bunuh-bakar-bapa-saudara-akibat-pertikaian-tanah-dipenjara-35-tahun",
       "readTime": "2 min read",
-      "id": 202
+      "id": 226
     },
     {
       "date": "2026-11-24",
@@ -3285,7 +3669,7 @@
       "sourceName": "Free Malaysia Today",
       "sourceUrl": "https://www.freemalaysiatoday.com/category/world/2026/11/24/israeli-airstrikes-kill-at-least-six-palestinians-in-gaza-say-medics",
       "readTime": "2 min read",
-      "id": 203
+      "id": 227
     },
     {
       "date": "2026-11-24",
@@ -3301,7 +3685,7 @@
       "sourceName": "Free Malaysia Today",
       "sourceUrl": "https://www.freemalaysiatoday.com/category/business/2026/11/24/indonesia-says-recent-singapore-gas-cuts-due-to-pipeline-repairs",
       "readTime": "2 min read",
-      "id": 204
+      "id": 228
     },
     {
       "date": "2026-11-24",
@@ -3317,7 +3701,7 @@
       "sourceName": "The Edge Malaysia",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1Iank5eFU2WkNGd2FVdHp4a1RzMEhzbURhOVZzby1rWjdGRi1MaHZMSGU5ZHowMVR6eGljSnJmRkVfYjhPeGFlRGRCUXUxQ0xu?oc=5",
       "readTime": "2 min read",
-      "id": 205
+      "id": 229
     },
     {
       "date": "2026-11-24",
@@ -3333,7 +3717,7 @@
       "sourceName": "Al Jazeera",
       "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNOVp2cVRPay15SFUyWmxiM2pUanBpejNFbnRtR1hrb2w2T3RrUDk0b2lweWdST2Zfa2U0bE50TEI1MC00MjdmNURnRmY1WlBOMjkzV09Xb011OEYtQ3N1dW5RdDdoSU9UX3BUZTJJVlRkY0d3ZDFIWjJPdDcta05IeWVtN3ppbnhNbEl0TzZQM0szcVVLSllla0RXZnliYUdjb3NjUVdXZUo1OEI0N0lDV1BB0gGyAUFVX3lxTE05WnZxVE9rLXlIVTJabGIzalRqcGl6M0VudG1HWGtvbDZPdGtQOTRvaXB5Z1JPZl9rZTRsTnRMQjUwLTQyN2Y1RGdGZjVaUE4yOTNXT1dvTXU4Ri1Dc3V1blF0N2hJT1RfcFRlMklWVGRjR3dkMUhaMk90Ny1rTkh5ZW03emlueE1sSXRPNlAzSzNxVUtKWWVrRFdmeWJhR2Nvc2NRV1dlSjU4QjQ3SUNXUEE?oc=5",
       "readTime": "2 min read",
-      "id": 206
+      "id": 230
     },
     {
       "date": "2026-11-24",
@@ -3349,7 +3733,7 @@
       "sourceName": "The Star",
       "sourceUrl": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPWXhXVzNYZk5ZSDlBbG1CbW8xNENoaG93dUg4aWRQdTJpaHJ2VWV5RUFma29GSnJGQXc4RDJramIyb0x6SGMxT1QzSmktcnIxeVFuNzMyc1N2T3NDSmEyTVBaZjBrVmw4NUcxbGVCUjZKaGYyQ2Y1N3BSOGh5bllWdkExbnZwUWlOenRSei0yY3Y0blRZeDBLSlBjMno2cUlxYzgzNVRjUEFfemNNcUZIUS1GM2pZNENGS3BXbTFhdndwd2d4dE9XLXYweDJubGszVWdCVWhrVW9VdjgxRzFzVw?oc=5",
       "readTime": "2 min read",
-      "id": 207
+      "id": 231
     },
     {
       "date": "2026-11-24",
@@ -3365,7 +3749,7 @@
       "sourceName": "Fragomen",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdEd6LXBFSnU3YUZYNUhYTjR6UW1yUWxScUhBVFlNWXBsOFhieGE0NDZrSFlyOF9oV3cxS3NsVWV6RUVCa3EycXpreC1xaTRGejRlQ2M0Zk10Nld1TXVJVkVjZm53WUJkZG1OTU1ISzJpODVNamZ3UXhXSExqWkxQS0Q3ZVZEYkVjeWdlUXlxRkllSkpXcXhBbVphOVoyS1FRbUs4c3R1d0dIR2s?oc=5",
       "readTime": "2 min read",
-      "id": 208
+      "id": 232
     },
     {
       "date": "2026-11-24",
@@ -3381,7 +3765,7 @@
       "sourceName": "The Guardian",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQURMN0U5ZlRtREdOVVJTTl9ZcVBSd1NNbWRSU256Z09HOFZVV3EzeTl4ZERwdWQ5am9uV3R5OWZkTGg0OEtWSGFxQy1XZFVZSHFGS051VTBPTm14bmttWkhUMVRiMWVvakJrcXJMdXRhbXFGd0o5c19wRWdTQ1o2Q0tpNWx2TlFodHJjRkJ1QndFZVJLQ0hsejZSSURLdy1IYkE?oc=5",
       "readTime": "2 min read",
-      "id": 209
+      "id": 233
     },
     {
       "date": "2026-11-24",
@@ -3397,7 +3781,7 @@
       "sourceName": "BernamaBiz",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5pdmR6X1ZhME1WUlpSZkh1bDBwVVpOdnphRnBqRWJpNzZNbDQ5NGJpTVpMb3hXMnN2TnpQZ3N4R2RDeVFDZnd0enZmaVR3b0dUcUctUFluX2hNdw?oc=5",
       "readTime": "2 min read",
-      "id": 210
+      "id": 234
     },
     {
       "date": "2026-11-24",
@@ -3413,7 +3797,7 @@
       "sourceName": "The Institute for Democracy and Economic Affairs - IDEAS",
       "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMkxRbjdhazJyRzJkdzBKVERVUkdaNnYxckllYzBNbW8wbUxIRDdKQ0hhZWV2M1BLS0lDdUcwbkVRNUR3WWFxUldHckN1ZGhndmF1TDBFRzZkLXhwWjJFWVFCTHJMU01XRTlnZl83dk0wRzlPR0lsM2wwSDV2dnFEZVpyZGNtLVNxazllbmdWdnJ0QQ?oc=5",
       "readTime": "2 min read",
-      "id": 211
+      "id": 235
     },
     {
       "date": "2026-11-23",
@@ -3429,7 +3813,7 @@
       "sourceName": "Malay Mail",
       "sourceUrl": "https://www.malaymail.com/news/malaysia/2026/11/23/what-new-socso-protection-and-incentives-can-gig-self-employed-workers-look-forward-to-in-2027/243453",
       "readTime": "2 min read",
-      "id": 212
+      "id": 236
     },
     {
       "date": "2026-11-23",
@@ -3445,7 +3829,7 @@
       "sourceName": "Malay Mail",
       "sourceUrl": "https://www.malaymail.com/news/malaysia/2026/11/22/sigh-of-relief-as-flood-evacuee-numbers-fall-across-selangor-and-perak/244352",
       "readTime": "2 min read",
-      "id": 213
+      "id": 237
     },
     {
       "date": "2026-11-23",
@@ -3461,7 +3845,7 @@
       "sourceName": "Malay Mail",
       "sourceUrl": "https://www.malaymail.com/news/malaysia/2026/11/22/there-are-bound-to-be-waves-but-dont-sink-the-ship-abang-jo-tells-gps/244349",
       "readTime": "2 min read",
-      "id": 214
+      "id": 238
     },
     {
       "date": "2026-11-23",
@@ -3477,7 +3861,7 @@
       "sourceName": "Malay Mail",
       "sourceUrl": "https://www.malaymail.com/news/malaysia/2026/11/22/stay-out-of-the-water-kelantan-beachgoers-warned-as-waves-top-15-metre/244348",
       "readTime": "2 min read",
-      "id": 215
+      "id": 239
     },
     {
       "date": "2026-11-23",
@@ -3493,7 +3877,7 @@
       "sourceName": "Malay Mail",
       "sourceUrl": "https://www.malaymail.com/news/malaysia/2026/11/22/chow-kon-yeow-rebuts-lim-guan-engs-rm210m-claim-says-penang-wont-pay-for-undelivered-water/244346",
       "readTime": "2 min read",
-      "id": 216
+      "id": 240
     },
     {
       "date": "2026-11-23",
@@ -3509,7 +3893,7 @@
       "sourceName": "Malay Mail",
       "sourceUrl": "https://www.malaymail.com/news/malaysia/2026/11/22/anwar-to-host-lao-deputy-pm-as-putrajaya-vientiane-seek-closer-economic-ties/244344",
       "readTime": "2 min read",
-      "id": 217
+      "id": 241
     },
     {
       "date": "2026-11-23",
@@ -3525,7 +3909,7 @@
       "sourceName": "Malay Mail",
       "sourceUrl": "https://www.malaymail.com/news/money/2026/11/22/malaysias-inflation-seen-rising-marginally-to-2pc-in-2027-on-higher-oil-price-assumption-says-apex-securities/244340",
       "readTime": "2 min read",
-      "id": 218
+      "id": 242
     },
     {
       "date": "2026-11-23",
@@ -3541,7 +3925,7 @@
       "sourceName": "Malay Mail",
       "sourceUrl": "https://www.malaymail.com/news/money/2026/11/22/pressure-on-the-healthcare-system-bnm-flags-rising-medical-costs-premiums-as-payouts-surge-13-fold/244339",
       "readTime": "2 min read",
-      "id": 219
+      "id": 243
     },
     {
       "date": "2026-11-23",
@@ -3557,7 +3941,7 @@
       "sourceName": "Malay Mail",
       "sourceUrl": "https://www.malaymail.com/news/money/2026/11/22/ringgit-expected-to-trade-with-slight-positive-bias-next-week-ahead-of-us-data/244166",
       "readTime": "2 min read",
-      "id": 220
+      "id": 244
     },
     {
       "date": "2026-11-23",
@@ -3573,7 +3957,7 @@
       "sourceName": "Malay Mail",
       "sourceUrl": "https://www.malaymail.com/news/money/2026/11/21/eu-mulls-tax-on-big-tech-to-boost-budget/244232",
       "readTime": "2 min read",
-      "id": 221
+      "id": 245
     },
     {
       "date": "2026-11-23",
@@ -3589,7 +3973,7 @@
       "sourceName": "Malay Mail",
       "sourceUrl": "https://www.malaymail.com/news/money/2026/11/21/ecb-names-new-board-members-next-chief-may-already-be-agreed/244228",
       "readTime": "2 min read",
-      "id": 222
+      "id": 246
     },
     {
       "date": "2026-11-23",
@@ -3605,7 +3989,7 @@
       "sourceName": "Free Malaysia Today",
       "sourceUrl": "https://www.freemalaysiatoday.com/category/world/2026/11/23/prabowo-to-name-indonesian-vp-candidates-on-monday-says-state-media",
       "readTime": "2 min read",
-      "id": 223
+      "id": 247
     },
     {
       "date": "2026-11-23",
@@ -3621,7 +4005,7 @@
       "sourceName": "Free Malaysia Today",
       "sourceUrl": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/11/23/ph-sabah-sokong-hajiji-kekal-kerjasama-grs-bn-ph",
       "readTime": "2 min read",
-      "id": 224
+      "id": 248
     },
     {
       "date": "2026-11-23",
@@ -3637,7 +4021,7 @@
       "sourceName": "Free Malaysia Today",
       "sourceUrl": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/11/23/sabah-belanja-lebih-rm1-bilion-bina-loji-rawatan-air",
       "readTime": "2 min read",
-      "id": 225
+      "id": 249
     },
     {
       "date": "2026-11-23",
@@ -3653,7 +4037,7 @@
       "sourceName": "Free Malaysia Today",
       "sourceUrl": "https://www.freemalaysiatoday.com/category/nation/2026/11/23/450-putrajaya-street-lights-out-due-to-cable-theft-says-deputy-minister",
       "readTime": "2 min read",
-      "id": 226
+      "id": 250
     },
     {
       "date": "2026-11-23",
@@ -3669,7 +4053,7 @@
       "sourceName": "Free Malaysia Today",
       "sourceUrl": "https://www.freemalaysiatoday.com/category/nation/2026/11/23/suspect-nabbed-over-foreigner-smuggling-bid-confirmed-to-be-akps-officer",
       "readTime": "2 min read",
-      "id": 227
+      "id": 251
     },
     {
       "date": "2026-11-23",
@@ -3685,7 +4069,7 @@
       "sourceName": "Free Malaysia Today",
       "sourceUrl": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/11/23/mahkamah-kekal-penjara-30-tahun-terhadap-2-lelaki-disabit-bunuh",
       "readTime": "2 min read",
-      "id": 228
+      "id": 252
     },
     {
       "date": "2026-11-23",
@@ -3701,7 +4085,7 @@
       "sourceName": "BernamaBiz",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9XbVVUT1p1a0I0TEhaU1lXS3VNTWlkWHRFcjdxU3hNME9qekFoOUVJWk5pX1kzcC1tdC1YaEJRLUkzS1NOSGJMeDQyMUdUU1JkUy04eDNYa2tTZw?oc=5",
       "readTime": "2 min read",
-      "id": 229
+      "id": 253
     },
     {
       "date": "2026-11-23",
@@ -3717,7 +4101,7 @@
       "sourceName": "The Edge Malaysia",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5WUU1iX3BhdndhSzhCdWlQeU9jYXA5SWF5OHRaYnQwem4wakJjenhac2VLOUJXY2NLTkFVd0hrSXJmYTRlbGhWZElmc04zQzBl?oc=5",
       "readTime": "2 min read",
-      "id": 230
+      "id": 254
     },
     {
       "date": "2026-11-23",
@@ -3733,7 +4117,7 @@
       "sourceName": "The Star",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVWp6TWVpbmFtczZzYkI5REtCdzBvdk9ybmM4ZFI1VG1mdUZUWjdkRXRLOTlWYzBFXzk0YWptTjBSa0UzUXRzZGNmODBlam1DcjJsMTVwdVJ0VUd0NHFHMGpmRXlNOFB5cmtDMUFqYWxQeTV0b3N1VDlzNV9OVmhfbTc5ZW16Y2x3U3RiZm40SV9TRFZ4UUNHUkc4cDNkNVZTMENCbXVUUFVGUQ?oc=5",
       "readTime": "2 min read",
-      "id": 231
+      "id": 255
     },
     {
       "date": "2026-11-23",
@@ -3749,7 +4133,7 @@
       "sourceName": "ARTICLE 19 - Defending freedom of expression and information.",
       "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSUlsWkt1c2dCTTl3RGZheXdCelNQcHlmRnFtYmE0Z2JueXh3bkRkSEM5ZFdOaVZGSEQwQ0JBNkE2MFAtNlVOV1Z4VDdPeTk2RDhLUHNzVEF1TzJPbmFybjNvOU5NQXFqNXg5ZXRQTDFMOEdobUp3WGxVN2lHbmZ2MFJaaTQxNWJuYUpnQVZYUFNpN0RnQmZxWGJpVll6OWc5clY4Z0w0MEt4UkJqRmNTVg?oc=5",
       "readTime": "2 min read",
-      "id": 232
+      "id": 256
     },
     {
       "date": "2026-11-23",
@@ -3765,7 +4149,7 @@
       "sourceName": "Fintech News Malaysia",
       "sourceUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNU1lkOExQS3o3eGNOQXEyTm5UWUhQVXg0NHJ6Nm9lYWY3NkNWdDg2MlQ1aDJIc2ZpVDFXV19vTjI3TzlwSEFiTEVVanBKajRRNm82TkRKZ1lac3duT0VwVkxlX3lObGxSZzN3Tk5oTFc2dm9wVkJXWnJKZ3dtemRTWEZrcHVCZFY3b21WZ21B?oc=5",
       "readTime": "2 min read",
-      "id": 233
+      "id": 257
     },
     {
       "date": "2026-11-23",
@@ -3781,7 +4165,7 @@
       "sourceName": "Malay Mail",
       "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVzJsZmI3Q3ZFellMdDhqV1hWcFB6LU01NEVEcm5Bd0VVQTNkNk1XRzVtR25WUHVhclZtYi1rdDg3MGtIb3RQOTA4MUZxSm9IRzBQY0FRWG9BNHRFZmYtVF9tYkJGVkI2QkxldUhnSnUxM3k1WXFjSG0yM1NWVkc0bWZFYXJkQWkwQktuZ0JHbVNlUzdJbzJjZks1WVlFMnZsdVlDaG44UVRPTko4WU5EVGdJUDI2ZmdtSkxpa1RrTdIBxAFBVV95cUxQZS1nODAyREJkcUJLZzlzeDhtRVdOUlBZUnVWQklFZ21CTEx4d18xRW52SndKenN6NElKcUdIMmg0NFBMaGJidHdIV083cHE4aDZ6X1ZLdXFtdkpZV2ZXNmZSSHlsMlVhQW5peUp6LW1oZVMyYVpPeWJ3LXpBZWZVMzdnbUZhWlVzN1dVT1BLWkhzODNvOHRxM0FNQzJXRHp0NlI2QkUtX1lWQXoya3JEbjdRRGEwMEhHM3ZQZkdVY0t1ZUEz?oc=5",
       "readTime": "2 min read",
-      "id": 234
+      "id": 258
     },
     {
       "date": "2026-11-23",
@@ -3797,10 +4181,10 @@
       "sourceName": "The Malaysian Reserve",
       "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWklLZ2ozdjZ2ZUZlVXdia19IYlhnVGg3am5vS0ZKZ2NXMmh6WGJkVWYyVmFiVVgwTmdXR1dmM3kyVHBXbm5oUzZ1VXJPZUdiOERfS3M4cUhUSmg4M1hEUF90M3k4dlJsWGdPWUE0NUxaTXZjYmtVSHpUWGgySDZhRndKX0pSUzhZVVNjeklFQ0RTc3laYUtJ?oc=5",
       "readTime": "2 min read",
-      "id": 235
+      "id": 259
     },
     {
-      "id": 236,
+      "id": 260,
       "date": "2026-11-22",
       "dateLabel": "22 Nov 2026",
       "category": "Diplomacy & National",
@@ -3816,7 +4200,7 @@
       "readTime": "2 min read"
     },
     {
-      "id": 237,
+      "id": 261,
       "date": "2026-11-22",
       "dateLabel": "22 Nov 2026",
       "category": "Bursa & Economy",
@@ -3832,7 +4216,7 @@
       "readTime": "2 min read"
     },
     {
-      "id": 238,
+      "id": 262,
       "date": "2026-11-22",
       "dateLabel": "22 Nov 2026",
       "category": "National Affairs",
@@ -3848,7 +4232,7 @@
       "readTime": "2 min read"
     },
     {
-      "id": 239,
+      "id": 263,
       "date": "2026-11-22",
       "dateLabel": "22 Nov 2026",
       "category": "Diplomacy & National",
@@ -3864,7 +4248,7 @@
       "readTime": "2 min read"
     },
     {
-      "id": 240,
+      "id": 264,
       "date": "2026-11-22",
       "dateLabel": "22 Nov 2026",
       "category": "National Affairs",
@@ -3880,7 +4264,7 @@
       "readTime": "2 min read"
     },
     {
-      "id": 241,
+      "id": 265,
       "date": "2026-11-22",
       "dateLabel": "22 Nov 2026",
       "category": "National Affairs",
@@ -3896,7 +4280,7 @@
       "readTime": "2 min read"
     },
     {
-      "id": 242,
+      "id": 266,
       "date": "2026-11-22",
       "dateLabel": "22 Nov 2026",
       "category": "National Affairs",
@@ -3912,7 +4296,7 @@
       "readTime": "2 min read"
     },
     {
-      "id": 243,
+      "id": 267,
       "date": "2026-11-22",
       "dateLabel": "22 Nov 2026",
       "category": "World & Markets",
@@ -3928,7 +4312,7 @@
       "readTime": "2 min read"
     },
     {
-      "id": 244,
+      "id": 268,
       "date": "2026-11-22",
       "dateLabel": "22 Nov 2026",
       "category": "World & Markets",
@@ -3944,7 +4328,7 @@
       "readTime": "2 min read"
     },
     {
-      "id": 245,
+      "id": 269,
       "date": "2026-11-22",
       "dateLabel": "22 Nov 2026",
       "category": "Technology & Science",
@@ -3960,7 +4344,7 @@
       "readTime": "2 min read"
     },
     {
-      "id": 246,
+      "id": 270,
       "date": "2026-11-22",
       "dateLabel": "22 Nov 2026",
       "category": "Technology & Science",
@@ -3976,7 +4360,7 @@
       "readTime": "2 min read"
     },
     {
-      "id": 247,
+      "id": 271,
       "date": "2026-11-22",
       "dateLabel": "22 Nov 2026",
       "category": "Technology & Science",
@@ -3992,7 +4376,7 @@
       "readTime": "2 min read"
     },
     {
-      "id": 248,
+      "id": 272,
       "date": "2026-11-22",
       "dateLabel": "22 Nov 2026",
       "category": "Bursa & Economy",
@@ -4008,7 +4392,7 @@
       "readTime": "2 min read"
     },
     {
-      "id": 249,
+      "id": 273,
       "date": "2026-11-22",
       "dateLabel": "22 Nov 2026",
       "category": "Bursa & Economy",
@@ -4024,7 +4408,7 @@
       "readTime": "2 min read"
     },
     {
-      "id": 250,
+      "id": 274,
       "date": "2026-11-22",
       "dateLabel": "22 Nov 2026",
       "category": "Bursa & Economy",
@@ -4040,7 +4424,7 @@
       "readTime": "2 min read"
     },
     {
-      "id": 251,
+      "id": 275,
       "date": "2026-11-22",
       "dateLabel": "22 Nov 2026",
       "category": "Bursa & Economy",
@@ -4056,7 +4440,7 @@
       "readTime": "2 min read"
     },
     {
-      "id": 252,
+      "id": 276,
       "date": "2026-11-22",
       "dateLabel": "22 Nov 2026",
       "category": "Technology & Science",
@@ -4072,7 +4456,7 @@
       "readTime": "2 min read"
     },
     {
-      "id": 253,
+      "id": 277,
       "date": "2026-11-22",
       "dateLabel": "22 Nov 2026",
       "category": "Technology & Science",
@@ -4088,7 +4472,7 @@
       "readTime": "2 min read"
     },
     {
-      "id": 254,
+      "id": 278,
       "date": "2026-11-22",
       "dateLabel": "22 Nov 2026",
       "category": "Technology & Science",
@@ -4104,7 +4488,7 @@
       "readTime": "2 min read"
     },
     {
-      "id": 255,
+      "id": 279,
       "date": "2026-11-22",
       "dateLabel": "22 Nov 2026",
       "category": "Technology & Science",
@@ -4120,7 +4504,7 @@
       "readTime": "2 min read"
     },
     {
-      "id": 256,
+      "id": 280,
       "date": "2026-11-22",
       "dateLabel": "22 Nov 2026",
       "category": "Technology & Science",
@@ -4136,7 +4520,7 @@
       "readTime": "2 min read"
     },
     {
-      "id": 257,
+      "id": 281,
       "date": "2026-11-22",
       "dateLabel": "22 Nov 2026",
       "category": "World & Markets",
@@ -4152,7 +4536,7 @@
       "readTime": "2 min read"
     },
     {
-      "id": 258,
+      "id": 282,
       "date": "2026-11-22",
       "dateLabel": "22 Nov 2026",
       "category": "Bursa & Economy",
@@ -4168,7 +4552,7 @@
       "readTime": "2 min read"
     },
     {
-      "id": 259,
+      "id": 283,
       "date": "2026-11-22",
       "dateLabel": "22 Nov 2026",
       "category": "National Affairs",
@@ -4184,7 +4568,7 @@
       "readTime": "2 min read"
     },
     {
-      "id": 260,
+      "id": 284,
       "date": "2026-11-21",
       "dateLabel": "21 Nov 2026",
       "category": "National Affairs",
@@ -4200,7 +4584,7 @@
       "readTime": "2 min read"
     },
     {
-      "id": 261,
+      "id": 285,
       "date": "2026-11-21",
       "dateLabel": "21 Nov 2026",
       "category": "National Affairs",
@@ -4216,7 +4600,7 @@
       "readTime": "2 min read"
     },
     {
-      "id": 262,
+      "id": 286,
       "date": "2026-11-21",
       "dateLabel": "21 Nov 2026",
       "category": "National Affairs",
@@ -4232,7 +4616,7 @@
       "readTime": "2 min read"
     },
     {
-      "id": 263,
+      "id": 287,
       "date": "2026-11-21",
       "dateLabel": "21 Nov 2026",
       "category": "National Affairs",
@@ -4248,7 +4632,7 @@
       "readTime": "2 min read"
     },
     {
-      "id": 264,
+      "id": 288,
       "date": "2026-11-21",
       "dateLabel": "21 Nov 2026",
       "category": "National Affairs",
@@ -4264,7 +4648,7 @@
       "readTime": "2 min read"
     },
     {
-      "id": 265,
+      "id": 289,
       "date": "2026-11-21",
       "dateLabel": "21 Nov 2026",
       "category": "Diplomacy & National",
@@ -4280,7 +4664,7 @@
       "readTime": "2 min read"
     },
     {
-      "id": 266,
+      "id": 290,
       "date": "2026-11-21",
       "dateLabel": "21 Nov 2026",
       "category": "Diplomacy & National",
@@ -4296,7 +4680,7 @@
       "readTime": "2 min read"
     },
     {
-      "id": 267,
+      "id": 291,
       "date": "2026-11-21",
       "dateLabel": "21 Nov 2026",
       "category": "National Affairs",
@@ -4312,7 +4696,7 @@
       "readTime": "2 min read"
     },
     {
-      "id": 268,
+      "id": 292,
       "date": "2026-11-21",
       "dateLabel": "21 Nov 2026",
       "category": "National Affairs",
@@ -4328,7 +4712,7 @@
       "readTime": "2 min read"
     },
     {
-      "id": 269,
+      "id": 293,
       "date": "2026-11-21",
       "dateLabel": "21 Nov 2026",
       "category": "National Affairs",
@@ -4344,7 +4728,7 @@
       "readTime": "2 min read"
     },
     {
-      "id": 270,
+      "id": 294,
       "date": "2026-11-21",
       "dateLabel": "21 Nov 2026",
       "category": "World & Markets",
@@ -4360,7 +4744,7 @@
       "readTime": "2 min read"
     },
     {
-      "id": 271,
+      "id": 295,
       "date": "2026-11-21",
       "dateLabel": "21 Nov 2026",
       "category": "World & Markets",
@@ -4376,7 +4760,7 @@
       "readTime": "2 min read"
     },
     {
-      "id": 272,
+      "id": 296,
       "date": "2026-11-21",
       "dateLabel": "21 Nov 2026",
       "category": "Technology & Science",
@@ -4392,7 +4776,7 @@
       "readTime": "2 min read"
     },
     {
-      "id": 273,
+      "id": 297,
       "date": "2026-11-21",
       "dateLabel": "21 Nov 2026",
       "category": "World & Markets",
@@ -4408,7 +4792,7 @@
       "readTime": "2 min read"
     },
     {
-      "id": 274,
+      "id": 298,
       "date": "2026-11-21",
       "dateLabel": "21 Nov 2026",
       "category": "World & Markets",
@@ -4424,7 +4808,7 @@
       "readTime": "2 min read"
     },
     {
-      "id": 275,
+      "id": 299,
       "date": "2026-11-21",
       "dateLabel": "21 Nov 2026",
       "category": "Bursa & Economy",
@@ -4440,7 +4824,7 @@
       "readTime": "2 min read"
     },
     {
-      "id": 276,
+      "id": 300,
       "date": "2026-11-21",
       "dateLabel": "21 Nov 2026",
       "category": "Bursa & Economy",
@@ -4453,390 +4837,6 @@
       ],
       "sourceName": "Fortune",
       "sourceUrl": "https://fortune.com/",
-      "readTime": "2 min read"
-    },
-    {
-      "id": 277,
-      "date": "2026-11-21",
-      "dateLabel": "21 Nov 2026",
-      "category": "Technology & Science",
-      "tag": "Early Cancer AI",
-      "headline": "University of Plymouth AI tool detects bladder cancer up to 5 years early across 70,000-patient study",
-      "summary": "PLYMOUTH, Nov 21 — Scientists at the University of Plymouth developed an AI screening algorithm capable of flagging subtle clinical precursors of bladder cancer up to five years before diagnosis with 85% sensitivity.",
-      "takeaways": [
-        "Validated on longitudinal health records from nearly 70,000 patients.",
-        "Could reduce invasive cystoscopy procedures and improve early-stage survival rates."
-      ],
-      "sourceName": "ScienceDaily",
-      "sourceUrl": "https://www.sciencedaily.com/",
-      "readTime": "2 min read"
-    },
-    {
-      "id": 278,
-      "date": "2026-11-21",
-      "dateLabel": "21 Nov 2026",
-      "category": "Technology & Science",
-      "tag": "SpaceX Dragon",
-      "headline": "SpaceX Dragon CRS-35 splashes down off California returning 3D-bioprinted blood vessels from ISS",
-      "summary": "LOS ANGELES, Nov 21 — NASA’s 35th SpaceX commercial resupply mission concluded with a Pacific Ocean splashdown returning 3D-bioprinted vascular constructs, frozen tumor organoids, and antibiotic-resistance samples.",
-      "takeaways": [
-        "3D-bioprinted blood vessels studied accelerated vascular aging in microgravity.",
-        "Tumor organoids will guide personalized oncology drug screening on Earth."
-      ],
-      "sourceName": "NASA",
-      "sourceUrl": "https://www.nasa.gov/",
-      "readTime": "2 min read"
-    },
-    {
-      "id": 279,
-      "date": "2026-11-21",
-      "dateLabel": "21 Nov 2026",
-      "category": "Technology & Science",
-      "tag": "Deep-Sea Discovery",
-      "headline": "HKUST biologists discover gutless deep-sea mollusk Chaetoderma shenloong powered by bacterial organelle",
-      "summary": "HONG KONG, Nov 21 — Researchers at the Hong Kong University of Science and Technology (HKUST) described Chaetoderma shenloong, a deep-sea mollusk living in oxygen-depleted waters without a digestive system.",
-      "takeaways": [
-        "Survives via a newly identified specialized organelle called the 'dracosphera' housing symbiotic bacteria.",
-        "Sheds new light on extreme metabolic adaptation in abyssal marine trenches."
-      ],
-      "sourceName": "SciTechDaily",
-      "sourceUrl": "https://scitechdaily.com/",
-      "readTime": "2 min read"
-    },
-    {
-      "id": 280,
-      "date": "2026-11-21",
-      "dateLabel": "21 Nov 2026",
-      "category": "Technology & Science",
-      "tag": "Tech Trust",
-      "headline": "Global digital infrastructure outages prompt calls for mandatory cloud redundancy audits",
-      "summary": "LONDON, Nov 21 — Following a week of cascading banking, aviation, and third-party CDN disruptions, technology policy institutes called for mandatory multi-cloud failover testing across critical infrastructure.",
-      "takeaways": [
-        "Analysts noted single-vendor software updates repeatedly triggered cross-sector outages.",
-        "Financial regulators in the US, UK, and Asia are reviewing operational resilience rules."
-      ],
-      "sourceName": "The Guardian",
-      "sourceUrl": "https://www.theguardian.com/technology",
-      "readTime": "2 min read"
-    },
-    {
-      "id": 281,
-      "date": "2026-11-21",
-      "dateLabel": "21 Nov 2026",
-      "category": "Bursa & Economy",
-      "tag": "US Treasury Rally",
-      "headline": "Global investors flood into U.S. Treasury bonds as equity volatility drives flight to safety",
-      "summary": "NEW YORK, Nov 21 — Fixed-income markets rallied at the end of the week as institutional managers shifted capital out of high-multiple tech stocks into 2-year and 10-year U.S. Treasury notes.",
-      "takeaways": [
-        "Treasury yields dipped across the curve as bond prices climbed.",
-        "Reflects hedging against a potential Q4 global growth slowdown."
-      ],
-      "sourceName": "Morningstar",
-      "sourceUrl": "https://www.morningstar.com/",
-      "readTime": "2 min read"
-    },
-    {
-      "id": 282,
-      "date": "2026-11-21",
-      "dateLabel": "21 Nov 2026",
-      "category": "National Affairs",
-      "tag": "Police Operations",
-      "headline": "Police shoot dead armed robbery suspect in Ipoh shootout and arrest Chow Kit stolen-taxi predator",
-      "summary": "IPOH / KUALA LUMPUR, Nov 21 — Perak police shot dead an armed suspect with multiple prior criminal records during an early-morning shootout in Ipoh, while KL police arrested a man using a stolen taxi to rob elderly victims in Chow Kit.",
-      "takeaways": [
-        "Firearms and stolen valuables were recovered from the scene in Ipoh.",
-        "KL police urged elderly pedestrians to remain vigilant around unlicensed taxis."
-      ],
-      "sourceName": "The Star",
-      "sourceUrl": "https://www.thestar.com.my/news/nation",
-      "readTime": "2 min read"
-    },
-    {
-      "id": 283,
-      "date": "2026-11-21",
-      "dateLabel": "21 Nov 2026",
-      "category": "National Affairs",
-      "tag": "MCMC Disaster Alert",
-      "headline": "Fahmi Fadzil: MCMC completing technical trials for National Disaster Warning System mobile broadcast alerts",
-      "summary": "PUTRAJAYA, Nov 21 — Communications Minister Fahmi Fadzil announced that the Malaysian Communications and Multimedia Commission (MCMC) is finalizing technical cell-broadcast tests for the National Disaster Warning System.",
-      "takeaways": [
-        "Will push instant flood, earthquake, and severe weather alerts directly to smartphones without requiring an app.",
-        "Rollout coordinated between MCMC, NADMA, and all domestic mobile telcos."
-      ],
-      "sourceName": "The Star",
-      "sourceUrl": "https://www.thestar.com.my/news/nation",
-      "readTime": "2 min read"
-    },
-    {
-      "id": 284,
-      "date": "2026-11-20",
-      "dateLabel": "20 Nov 2026",
-      "category": "Diplomacy & National",
-      "tag": "APEC Investments",
-      "headline": "Anwar secures RM9.2b in indicative Chinese high-tech & green energy investments at APEC Shenzhen",
-      "summary": "SHENZHEN, Nov 20 — Prime Minister Datuk Seri Anwar Ibrahim concluded Malaysia’s working visit to the 33rd APEC Summit in Shenzhen with RM9.2 billion in indicative investment proposals from Chinese high-tech and new energy companies.",
-      "takeaways": [
-        "Projects target industrial parks across Kedah, Penang, Selangor, and Pahang.",
-        "Covers EV components, solar storage, and advanced semiconductor packaging."
-      ],
-      "sourceName": "Free Malaysia Today",
-      "sourceUrl": "https://www.freemalaysiatoday.com/",
-      "readTime": "2 min read"
-    },
-    {
-      "id": 285,
-      "date": "2026-11-20",
-      "dateLabel": "20 Nov 2026",
-      "category": "Diplomacy & National",
-      "tag": "US Chip Curbs",
-      "headline": "Lim Guan Eng urges Putrajaya to press U.S. over remote-access AI chip licensing rules on Malaysia",
-      "summary": "KUALA LUMPUR, Nov 20 — DAP adviser Lim Guan Eng urged PM Anwar Ibrahim to challenge Washington’s new BIS licensing mandate for advanced AI chips shipped to Malaysia, calling it unfair 'collective punishment'.",
-      "takeaways": [
-        "Malaysia was grouped with Thailand, Indonesia, Singapore, and Brazil under new diversion-risk rules.",
-        "Local data-centre operators seek fast-track validated end-user exemptions."
-      ],
-      "sourceName": "Malay Mail",
-      "sourceUrl": "https://www.malaymail.com/news/malaysia",
-      "readTime": "2 min read"
-    },
-    {
-      "id": 286,
-      "date": "2026-11-20",
-      "dateLabel": "20 Nov 2026",
-      "category": "Diplomacy & National",
-      "tag": "Wisma Putra & ICJ",
-      "headline": "Malaysia welcomes ICJ landmark verdict holding Myanmar responsible for Rohingya genocide",
-      "summary": "PUTRAJAYA, Nov 20 — Wisma Putra stated that Malaysia respects and welcomes the International Court of Justice (ICJ) ruling formally holding Myanmar responsible for genocide against the Rohingya under the 1948 Convention.",
-      "takeaways": [
-        "Urged ASEAN and the UN Security Council to enforce accountability and safe humanitarian conditions.",
-        "Malaysia currently hosts over 100,000 registered Rohingya refugees."
-      ],
-      "sourceName": "Malay Mail",
-      "sourceUrl": "https://www.malaymail.com/news/malaysia",
-      "readTime": "2 min read"
-    },
-    {
-      "id": 287,
-      "date": "2026-11-20",
-      "dateLabel": "20 Nov 2026",
-      "category": "Diplomacy & National",
-      "tag": "Pardons Addendum",
-      "headline": "Declassified Pardons Board papers show cabinet interactions over house arrest addendum, says Lim Guan Eng",
-      "summary": "KUALA LUMPUR, Nov 20 — Following the declassification of Federal Territories Pardons Board documents for court proceedings, political leaders weighed in on recorded ministerial objections including from Youth and Sports Minister Hannah Yeoh.",
-      "takeaways": [
-        "Documents were tabled to assist the court in the Malaysian Bar's judicial review application.",
-        "Debate continued across coalition lines over transparency and constitutional procedure."
-      ],
-      "sourceName": "Malay Mail",
-      "sourceUrl": "https://www.malaymail.com/news/malaysia",
-      "readTime": "2 min read"
-    },
-    {
-      "id": 288,
-      "date": "2026-11-20",
-      "dateLabel": "20 Nov 2026",
-      "category": "Bursa & Economy",
-      "tag": "Malaysia CPI",
-      "headline": "Malaysia’s October headline inflation edges up modestly to 1.9% amid stable domestic food and fuel prices",
-      "summary": "PUTRAJAYA, Nov 20 — The Department of Statistics Malaysia (DOSM) reported that Malaysia’s Consumer Price Index (CPI) rose 1.9% year-on-year in October 2026, remaining benign relative to regional peers.",
-      "takeaways": [
-        "Targeted diesel and fuel subsidy rationalization kept transport inflation contained.",
-        "Supports Bank Negara Malaysia's steady Overnight Policy Rate (OPR) stance."
-      ],
-      "sourceName": "The Star",
-      "sourceUrl": "https://www.thestar.com.my/business",
-      "readTime": "2 min read"
-    },
-    {
-      "id": 289,
-      "date": "2026-11-20",
-      "dateLabel": "20 Nov 2026",
-      "category": "National Affairs",
-      "tag": "MetMalaysia Warning",
-      "headline": "MetMalaysia issues severe thunderstorm warnings across Klang Valley, Putrajaya, Johor, Sabah and Labuan",
-      "summary": "PETALING JAYA, Nov 20 — MetMalaysia issued severe thunderstorm alerts forecasting heavy rain, lightning, and gusty winds across Kuala Lumpur, Selangor, Putrajaya, Johor, Sabah, and Labuan.",
-      "takeaways": [
-        "Advisories triggered evening flash-flood monitoring across urban highways.",
-        "Residents in low-lying river basins advised to track public warning sirens."
-      ],
-      "sourceName": "Malay Mail",
-      "sourceUrl": "https://www.malaymail.com/news/malaysia",
-      "readTime": "2 min read"
-    },
-    {
-      "id": 290,
-      "date": "2026-11-20",
-      "dateLabel": "20 Nov 2026",
-      "category": "Bursa & Economy",
-      "tag": "Penang AI Talent",
-      "headline": "Penang expands state funding for early STEM and AI talent pipeline to support semiconductor sector",
-      "summary": "GEORGE TOWN, Nov 20 — The Penang state government announced new funding allocations for school and polytechnic AI and semiconductor engineering programs to meet surging talent demand from Bayan Lepas and Batu Kawan fabs.",
-      "takeaways": [
-        "Partners with multinational E&E employers to modernize IC design curricula.",
-        "Aims to reduce Malaysia's engineering talent deficit over the next five years."
-      ],
-      "sourceName": "New Straits Times",
-      "sourceUrl": "https://www.nst.com.my/",
-      "readTime": "2 min read"
-    },
-    {
-      "id": 291,
-      "date": "2026-11-20",
-      "dateLabel": "20 Nov 2026",
-      "category": "World & Markets",
-      "tag": "Shenzhen Declaration",
-      "headline": "Trump, Xi, and Putin conclude Shenzhen trilateral summit with declaration on nuclear risk & UN reform",
-      "summary": "SHENZHEN, Nov 20 — The U.S., Chinese, and Russian presidents wrapped up their three-way summit in Shenzhen by issuing a joint declaration on nuclear risk reduction, energy supply stability, and UN reform.",
-      "takeaways": [
-        "Communiqué notably omitted direct commitments on ending the war in Ukraine.",
-        "Marked the most closely watched diplomatic meeting of the 2026 APEC week."
-      ],
-      "sourceName": "Astro Awani",
-      "sourceUrl": "https://www.astroawani.com/",
-      "readTime": "2 min read"
-    },
-    {
-      "id": 292,
-      "date": "2026-11-20",
-      "dateLabel": "20 Nov 2026",
-      "category": "World & Markets",
-      "tag": "China-Australia-Indonesia",
-      "headline": "Xi Jinping holds bilateral summits in Shenzhen with Australia’s Albanese and Indonesia’s Prabowo Subianto",
-      "summary": "SHENZHEN, Nov 20 — On the sidelines of APEC, Chinese President Xi Jinping met Australian PM Anthony Albanese to mark steps toward 55 years of diplomatic ties and held talks with Indonesian President Prabowo Subianto.",
-      "takeaways": [
-        "Discussions covered critical minerals, green energy trade, and South China Sea maritime stability.",
-        "Reinforced intra-Asia trade ties amid U.S. tariff uncertainty."
-      ],
-      "sourceName": "Astro Awani",
-      "sourceUrl": "https://www.astroawani.com/",
-      "readTime": "2 min read"
-    },
-    {
-      "id": 293,
-      "date": "2026-11-20",
-      "dateLabel": "20 Nov 2026",
-      "category": "World & Markets",
-      "tag": "ICJ Verdict",
-      "headline": "International Court of Justice formally holds Myanmar responsible for Rohingya genocide in historic first",
-      "summary": "THE HAGUE, Nov 20 — In a landmark judgment, the UN’s International Court of Justice ruled that Myanmar violated the 1948 Genocide Convention against the Rohingya minority—the first time the court has held a state directly responsible for genocide.",
-      "takeaways": [
-        "Case originally brought by The Gambia with backing from the OIC including Malaysia.",
-        "Triggers global legal pressure for reparations and international sanctions."
-      ],
-      "sourceName": "The Guardian",
-      "sourceUrl": "https://www.theguardian.com/world",
-      "readTime": "2 min read"
-    },
-    {
-      "id": 294,
-      "date": "2026-11-20",
-      "dateLabel": "20 Nov 2026",
-      "category": "World & Markets",
-      "tag": "UK-EU Reset",
-      "headline": "Downing Street announces post-Brexit 'reset' deal agreed with the European Union",
-      "summary": "LONDON, Nov 20 — The UK government announced it has reached agreement with Brussels on a post-Brexit 'reset' package covering veterinary checks, youth mobility quotas, and security cooperation.",
-      "takeaways": [
-        "Follow-on technical talks will continue on fisheries and regulatory alignment.",
-        "Aims to reduce cross-Channel trade friction for British exporters."
-      ],
-      "sourceName": "The Guardian",
-      "sourceUrl": "https://www.theguardian.com/politics",
-      "readTime": "2 min read"
-    },
-    {
-      "id": 295,
-      "date": "2026-11-20",
-      "dateLabel": "20 Nov 2026",
-      "category": "World & Markets",
-      "tag": "COP31 Clash",
-      "headline": "African ministers slam wealthy nations at COP31 Antalya over climate finance and fossil-fuel language",
-      "summary": "ANTALYA, Nov 20 — Going into the final scheduled day of COP31 in Turkey, African environment ministers and small-island delegates criticized draft texts for watering down climate adaptation finance commitments.",
-      "takeaways": [
-        "Accused developed polluting nations of shifting public grant obligations onto private loans.",
-        "Set the stage for weekend overtime negotiations in Antalya."
-      ],
-      "sourceName": "The Guardian",
-      "sourceUrl": "https://www.theguardian.com/environment",
-      "readTime": "2 min read"
-    },
-    {
-      "id": 296,
-      "date": "2026-11-20",
-      "dateLabel": "20 Nov 2026",
-      "category": "Bursa & Economy",
-      "tag": "Asia Tech Plunge",
-      "headline": "Tokyo’s Nikkei (-5.1%) and Seoul’s Kospi (-5.2%) plunge as global AI equity rout accelerates",
-      "summary": "TOKYO / SEOUL, Nov 20 — Asian equity benchmarks suffered steep losses on Friday as Wall Street’s post-Anthropic IPO rotation triggered a 5.1% drop in Japan’s Nikkei 225 and a 5.2% slide in South Korea’s Kospi.",
-      "takeaways": [
-        "Chipmakers and data-centre hardware suppliers led declines across Tokyo, Seoul, and Taipei.",
-        "Investors questioned the near-term return on multi-trillion-dollar AI infrastructure budgets."
-      ],
-      "sourceName": "Al Jazeera",
-      "sourceUrl": "https://www.aljazeera.com/economy/",
-      "readTime": "2 min read"
-    },
-    {
-      "id": 297,
-      "date": "2026-11-20",
-      "dateLabel": "20 Nov 2026",
-      "category": "Bursa & Economy",
-      "tag": "Citigroup Generals",
-      "headline": "Citigroup warns S&P 500 'Generals' indicator is near flashing red as 4 of top 7 megacaps test 200-DMA",
-      "summary": "NEW YORK, Nov 20 — Citigroup equity strategists issued a note warning that their 'Generals' risk indicator is close to triggering as Nvidia, Alphabet, Meta Platforms, and Broadcom test their 200-day moving averages.",
-      "takeaways": [
-        "Signal triggers when four of the seven largest S&P 500 companies stay below their 200-DMA for five days.",
-        "Historically preceded broader market leadership rotations in 2000 and late 2021."
-      ],
-      "sourceName": "Morningstar",
-      "sourceUrl": "https://www.morningstar.com/",
-      "readTime": "2 min read"
-    },
-    {
-      "id": 298,
-      "date": "2026-11-20",
-      "dateLabel": "20 Nov 2026",
-      "category": "Bursa & Economy",
-      "tag": "California Nvidia Probe",
-      "headline": "California regulators probe Nvidia chip export compliance pathways as European chipmaker ASML slides",
-      "summary": "SACRAMENTO / AMSTERDAM, Nov 20 — California state authorities opened an inquiry into semiconductor export compliance pathways involving Nvidia, while European lithography giant ASML dropped in sympathy with global chip stocks.",
-      "takeaways": [
-        "Follows federal scrutiny over whether restricted AI chips reached Chinese entities via intermediaries.",
-        "Added regulatory headwinds to semiconductor equipment valuations."
-      ],
-      "sourceName": "The Guardian",
-      "sourceUrl": "https://www.theguardian.com/business",
-      "readTime": "2 min read"
-    },
-    {
-      "id": 299,
-      "date": "2026-11-20",
-      "dateLabel": "20 Nov 2026",
-      "category": "Bursa & Economy",
-      "tag": "ECB & Bond Yields",
-      "headline": "Bundesbank President Joachim Nagel signals potential ECB rate-hike risks if inflation remains sticky",
-      "summary": "FRANKFURT, Nov 20 — Bundesbank President Joachim Nagel warned that the European Central Bank cannot rule out further interest rate hikes if wage growth, energy costs, and AI capex demand keep inflation elevated.",
-      "takeaways": [
-        "Pushed Eurozone sovereign bond yields higher across the curve.",
-        "Echoed hawkish warnings issued by the IMF and Reserve Bank of Australia earlier in the week."
-      ],
-      "sourceName": "CaixaBank Research",
-      "sourceUrl": "https://www.caixabankresearch.com/",
-      "readTime": "2 min read"
-    },
-    {
-      "id": 300,
-      "date": "2026-11-20",
-      "dateLabel": "20 Nov 2026",
-      "category": "Bursa & Economy",
-      "tag": "Nasdaq Iceland",
-      "headline": "Iceland’s Blue Lagoon Corp officially debuts shares on the Nasdaq Iceland Main Market",
-      "summary": "REYKJAVIK, Nov 20 — Geothermal spa and hospitality operator Blue Lagoon Corp completed its public listing on the Nasdaq Iceland Main Market following resilient post-volcanic tourism recovery.",
-      "takeaways": [
-        "One of the most prominent Nordic consumer and tourism listings of Q4 2026.",
-        "Proceeds will fund sustainable geothermal resort upgrades."
-      ],
-      "sourceName": "Nasdaq",
-      "sourceUrl": "https://www.nasdaq.com/",
       "readTime": "2 min read"
     }
   ]
